@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/space_m"
+    android:paddingBottom="@dimen/space_m">
+
+    <TextView
+        android:id="@+id/tv_domain_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Text.ItemTitle"
+        tools:text="Vận động" />
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/chip_group_level"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_s"
+        app:singleSelection="true"
+        app:selectionRequired="true"
+        app:chipSpacingVertical="@dimen/space_xs">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chip_level_independent"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/assess_level_independent" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chip_level_supervision"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/assess_level_supervision" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chip_level_assistance"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="@string/assess_level_assistance" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chip_level_dependent"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/assess_level_dependent" />
+    </com.google.android.material.chip.ChipGroup>
+</LinearLayout>

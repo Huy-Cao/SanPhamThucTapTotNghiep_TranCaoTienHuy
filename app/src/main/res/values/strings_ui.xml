@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="err_title_permission">Không đủ quyền</string>
+    <string name="err_title_conflict">Dữ liệu vừa thay đổi</string>
+    <string name="err_title_connection">Không kết nối được</string>
+    <string name="err_title_business">Không thực hiện được</string>
+    <string name="err_title_unexpected">Đã xảy ra lỗi</string>
+
+    <string name="login_err_username">Vui lòng nhập tên đăng nhập</string>
+    <string name="login_err_password">Vui lòng nhập mật khẩu</string>
+    <string name="login_in_progress">Đang đăng nhập…</string>
+    <string name="login_welcome_back">Xin chào %1$s</string>
+    <string name="login_forgot_hint">Liên hệ quản trị viên để được đặt lại mật khẩu.</string>
+
+    <string name="shift_service_hours">%1$s · %2$.1f giờ</string>
+    <string name="shift_day_hours">%1$s · %2$.1f giờ</string>
+    <string name="shift_list_empty">Không có ca nào ở mục này.</string>
+    <string name="shift_accepted_toast">Đã nhận ca</string>
+    <string name="shift_rejected_toast">Đã gửi từ chối tới điều phối viên</string>
+    <string name="reject_err_reason">Vui lòng chọn một lý do từ chối</string>
+
+    <string name="checklist_progress_fmt">Đã xong %1$d trên %2$d công việc</string>
+    <string name="checklist_elapsed_fmt">Đã làm %1$s</string>
+
+    <string name="checklist_window_fmt">Bắt đầu lúc %1$s · dự kiến kết thúc %2$s</string>
+    <string name="checklist_not_checked_in">Chưa điểm danh vào ca</string>
+
+    <string name="checklist_overtime_fmt">Quá giờ dự kiến %1$s — nhớ bấm kết thúc ca</string>
+    <string name="checklist_note_saved">Đã lưu ghi chú công việc</string>
+    <string name="checklist_planned_fmt">Theo lịch %1$s</string>
+    <string name="checklist_done_at">Xong lúc %1$s</string>
+
+    <string name="record_err_condition">Vui lòng chọn tình trạng người bệnh</string>
+    <string name="record_confirm_title">Kết thúc ca?</string>
+    <string name="record_confirm_msg">Sau khi kết thúc, ca chuyển sang hoàn thành và giờ công được chốt. Bạn không sửa lại được.</string>
+    <string name="record_done_toast">Đã kết thúc ca. Cảm ơn bạn.</string>
+
+    <string name="incident_err_type">Vui lòng chọn loại sự cố</string>
+    <string name="incident_sent">Đã gửi báo cáo sự cố</string>
+    <string name="incident_sent_urgent">Đã gửi. Điều phối viên được báo ngay do mức độ nghiêm trọng.</string>
+
+    <string name="open_shifts_tab_market">Ca trống</string>
+    <string name="open_shifts_tab_mine">Đơn của tôi</string>
+    <string name="claim_withdraw">Rút đơn</string>
+    <string name="claim_withdraw_confirm">Rút đơn xin nhận ca này? Bạn vẫn xin lại được chừng nào ca còn trống.</string>
+    <string name="claim_withdrawn">Đã rút đơn</string>
+    <string name="claim_none">Bạn chưa gửi đơn xin nhận ca nào</string>
+    <string name="claim_mine_hint">Đơn bạn đã gửi. Chỉ rút được đơn đang chờ duyệt.</string>
+    <string name="claim_sent_fmt">%1$s · gửi lúc %2$s</string>
+    <string name="profile_stats">Thống kê công việc</string>
+    <string name="profile_feedback">Người nhà đánh giá về tôi</string>
+    <string name="stat_shifts_week">Ca trong tuần này</string>
+    <string name="stat_hours_month">Số giờ trong tháng</string>
+    <string name="stat_done_month">Ca đã hoàn thành trong tháng</string>
+    <string name="stat_hours_fmt">%1$.1f giờ</string>
+    <string name="stat_shift_fmt">%1$d ca</string>
+    <string name="rating_summary_fmt">Trung bình %1$s trên %2$d lượt đánh giá</string>
+    <string name="rating_none">Chưa có lượt đánh giá nào</string>
+    <string name="cert_none">Chưa có chứng chỉ nào</string>
+    <string name="cert_more_fmt">và %1$d chứng chỉ khác</string>
+    <string name="profile_exp">%1$d năm kinh nghiệm</string>
+    <string name="profile_status_changed">Đã chuyển sang: %1$s</string>
+    <string name="profile_logout_confirm">Bạn sẽ phải đăng nhập lại để tiếp tục làm việc.</string>
+
+    <string name="dash_critical_msg">Có %1$d sự cố mức nguy kịch chưa xử lý. Hãy mở ngay.</string>
+    <string name="dash_stuck_title">Có ca quên bấm kết thúc</string>
+    <string name="dash_stuck_msg">%1$d ca đang ở trạng thái đang làm quá lâu. Giờ công sẽ sai nếu không xử lý.</string>
+
+    <string name="assign_cand_meta">%1$d năm kinh nghiệm · đã nhận %2$.1f giờ hôm nay</string>
+    <string name="assign_reason_missing_fmt">Thiếu kỹ năng: %1$s</string>
+    <string name="assign_blocked_hint">Người này không phân công được cho ca hiện tại. Xem lý do ngay bên dưới tên.</string>
+    <string name="assign_confirm_title">Phân công ca?</string>
+    <string name="assign_confirm_msg">Giao ca này cho %1$s. Người đó sẽ nhận được thông báo để xác nhận.</string>
+    <string name="assign_done">Đã phân công cho %1$s</string>
+    <string name="assign_warn_title">Phân công được nhưng cần lưu ý</string>
+    <string name="assign_warn_cert">• Không có chứng chỉ còn hiệu lực tại thời điểm ca diễn ra.</string>
+    <string name="assign_warn_rest">• Khoảng nghỉ giữa hai ca liền kề dưới 8 giờ.</string>
+    <string name="assign_warn_hours">• Đã nhận %1$.1f giờ trong ngày hôm đó.</string>
+
+    <string name="family_no_patient">Tài khoản của bạn chưa được liên kết với người bệnh nào. Liên hệ điều phối viên để được thêm.</string>
+    <string name="family_patient_meta">%1$d tuổi · đang được chăm sóc</string>
+
+    <string name="assign_shift_line">%1$s · %2$s, %3$s</string>
+    <string name="assign_service_line">%1$s · %2$s</string>
+    <string name="money_per_hour">%1$s đ/giờ</string>
+    <string name="percent_fmt">%1$d%%</string>
+
+    <string name="patient_age_fmt">%1$d tuổi</string>
+    <string name="patient_empty">Không tìm thấy người bệnh nào.</string>
+    <string name="patient_saved">Đã lưu hồ sơ người bệnh</string>
+    <string name="patient_dup_title">Có thể đã có hồ sơ này</string>
+    <string name="patient_dup_msg">Tìm thấy hồ sơ trùng tên và ngày sinh, hoặc trùng số điện thoại:
+
+%1$s
+
+Nhập trùng sẽ làm lịch sử chăm sóc bị chia đôi. Bạn vẫn muốn tạo hồ sơ mới?</string>
+    <string name="patient_dup_continue">Vẫn tạo mới</string>
+    <string name="patient_deactivate_confirm">Hồ sơ của %1$s sẽ chuyển sang ngừng sử dụng. Dữ liệu cũ vẫn được giữ nguyên và có thể mở lại sau.</string>
+    <string name="patient_deactivated">Đã ngừng sử dụng hồ sơ</string>
+    <string name="err_required_name">Vui lòng nhập họ tên</string>
+    <string name="err_required_gender">Vui lòng chọn giới tính</string>
+    <string name="err_no_dialer">Máy không có ứng dụng gọi điện</string>
+
+    <string name="assess_version_fmt">Phiên bản %1$d · %2$s · %3$s</string>
+    <string name="assess_chip_fmt">%1$s: %2$s</string>
+    <string name="assess_stale">cần đánh giá lại</string>
+    <string name="assess_saved">Đã lưu đánh giá nhu cầu</string>
+    <string name="assess_err_level">Vui lòng chấm mức độ cho: %1$s</string>
+
+    <string name="assess_first_title">Lần đánh giá đầu tiên</string>
+    <string name="assess_first_msg">Chấm đủ mọi lĩnh vực để kế hoạch chăm sóc bám đúng nhu cầu thật của người bệnh.</string>
+    <string name="assess_next_version">Sẽ lưu thành phiên bản %1$d</string>
+
+    <string name="contact_primary_title">Sẽ thay người liên hệ chính hiện tại</string>
+    <string name="contact_saved">Đã lưu người liên hệ</string>
+    <string name="err_required_relationship">Vui lòng chọn quan hệ với người bệnh</string>
+    <string name="err_required_phone">Vui lòng nhập số điện thoại</string>
+
+    <string name="incident_empty">Không có sự cố nào ở mục này.</string>
+    <string name="incident_reported_by">%1$s · báo bởi %2$s</string>
+    <string name="incident_taken">Bạn đã nhận xử lý sự cố này</string>
+    <string name="incident_err_resolution">Chuyển sang bước này thì bắt buộc điền kết quả xử lý</string>
+    <string name="incident_confirm_title">Chuyển sang %1$s?</string>
+    <string name="incident_confirm_msg">Thao tác này được ghi vào diễn tiến và không xoá được.</string>
+    <string name="incident_status_changed">Đã chuyển sang: %1$s</string>
+
+    <string name="request_estimate_pending">Chọn đủ thông tin để tính</string>
+    <string name="request_estimate_fmt">%1$s đ · %2$d ngày</string>
+    <string name="request_created">Đã tạo yêu cầu dịch vụ</string>
+    <string name="request_approve_title">Duyệt yêu cầu?</string>
+    <string name="request_approve_msg">Sau khi duyệt, đơn giá được khoá và không sửa lại được. Chi phí ước tính: %1$s đồng.</string>
+    <string name="request_approved">Đã duyệt yêu cầu</string>
+    <string name="request_rejected">Đã từ chối yêu cầu</string>
+    <string name="request_err_reason">Vui lòng nhập lý do từ chối</string>
+    <string name="err_required_patient">Vui lòng chọn người bệnh</string>
+    <string name="err_required_service">Vui lòng chọn loại dịch vụ</string>
+    <string name="err_required_period">Vui lòng chọn đủ ngày bắt đầu và kết thúc</string>
+    <string name="err_required_time">Vui lòng chọn đủ ngày và giờ</string>
+    <string name="err_required_plan">Vui lòng chọn kế hoạch chăm sóc</string>
+
+    <string name="plan_created">Đã lập kế hoạch chăm sóc</string>
+    <string name="plan_err_task_name">Vui lòng nhập tên công việc</string>
+    <string name="plan_err_no_task">Kế hoạch phải có ít nhất một công việc</string>
+
+    <string name="shift_preview_incomplete">Chưa đủ thông tin để xem trước</string>
+    <string name="shift_preview_incomplete_msg">Chọn ngày bắt đầu, ngày kết thúc và ít nhất một thứ trong tuần.</string>
+    <string name="shift_preview_count_fmt">Sẽ tạo %1$d ca</string>
+    <string name="shift_preview_range">Từ %1$s đến %2$s</string>
+    <string name="shift_preview_too_many">Quá nhiều ca</string>
+    <string name="shift_preview_too_many_msg">Khoảng ngày này sẽ tạo %1$d ca, vượt mức an toàn %2$d ca một lần. Hãy chia thành nhiều đợt ngắn hơn.</string>
+    <string name="shift_created_one">Đã tạo ca chăm sóc</string>
+    <string name="shift_created_many">Đã tạo %1$d ca</string>
+    <string name="shift_skipped_msg">Có %1$d ngày bị bỏ qua:
+
+%2$s</string>
+    <string name="schedule_empty">Không có ca nào trong ngày này.</string>
+
+    <string name="handover_not_done">Chưa xong</string>
+    <string name="handover_none_done">Chưa có việc nào hoàn thành</string>
+    <string name="handover_none_pending">Không còn việc nào tồn lại</string>
+    <string name="handover_err_note">Vui lòng ghi lời dặn cho ca sau</string>
+    <string name="handover_sent">Đã gửi bàn giao</string>
+
+    <string name="pwd_safe_title">Mật khẩu được bảo vệ thế nào</string>
+    <string name="pwd_safe_msg">Việc so khớp mật khẩu do máy chủ dữ liệu thực hiện. Ứng dụng không lưu và không đọc được mật khẩu của bạn.</string>
+    <string name="pwd_err_current">Vui lòng nhập mật khẩu hiện tại</string>
+    <string name="pwd_err_new">Vui lòng nhập mật khẩu mới</string>
+    <string name="pwd_err_mismatch">Hai lần nhập không khớp nhau</string>
+    <string name="pwd_changed">Đã đổi mật khẩu</string>
+
+    <string name="cg_meta_fmt">%1$d năm kinh nghiệm · %2$d kỹ năng</string>
+    <string name="cg_cert_expiring">Chứng chỉ hết hạn ngày %1$s</string>
+    <string name="cg_cert_expired">Chứng chỉ đã hết hạn từ %1$s</string>
+    <string name="cg_empty">Chưa có nhân sự nào.</string>
+    <string name="cg_saved">Đã lưu hồ sơ nhân sự</string>
+    <string name="cg_err_rate">Vui lòng nhập đơn giá theo giờ</string>
+    <string name="cg_err_account">Vui lòng chọn tài khoản gắn với hồ sơ</string>
+    <string name="cg_skills_effect">Bỏ một kỹ năng có thể làm người này không còn đủ điều kiện cho ca đã nhận. Hệ thống sẽ chặn và báo rõ nếu điều đó xảy ra.</string>
+
+    <string name="cert_saved">Đã thêm chứng chỉ</string>
+    <string name="cert_err_name">Vui lòng nhập tên chứng chỉ</string>
+    <string name="cert_err_issue_date">Vui lòng chọn ngày cấp</string>
+    <string name="cert_file_todo">Chức năng đính kèm ảnh chứng chỉ sẽ bổ sung sau.</string>
+
+    <string name="svc_inactive">ngừng cung cấp</string>
+    <string name="svc_saved">Đã lưu loại dịch vụ</string>
+    <string name="svc_close_title">Ngừng cung cấp dịch vụ?</string>
+    <string name="svc_close_msg">Dịch vụ %1$s sẽ không còn xuất hiện khi tạo yêu cầu mới. Các yêu cầu đã có vẫn chạy bình thường.</string>
+    <string name="svc_reopen_title">Mở lại dịch vụ?</string>
+    <string name="svc_reopen_msg">Dịch vụ %1$s sẽ xuất hiện trở lại khi tạo yêu cầu mới.</string>
+    <string name="svc_closed">Đã ngừng cung cấp</string>
+    <string name="svc_reopened">Đã mở lại dịch vụ</string>
+
+    <string name="user_empty">Không tìm thấy tài khoản nào.</string>
+    <string name="user_created">Đã tạo tài khoản</string>
+    <string name="user_err_username">Vui lòng nhập tên đăng nhập</string>
+    <string name="user_err_email">Vui lòng nhập email</string>
+    <string name="user_err_password">Vui lòng nhập mật khẩu</string>
+    <string name="user_err_roles">Vui lòng chọn ít nhất một vai trò</string>
+    <string name="user_reset_password">Đặt lại mật khẩu</string>
+    <string name="user_edit_roles">Đổi vai trò</string>
+
+    <string name="user_roles_changed">Đã đổi vai trò. Người dùng đang đăng nhập sẽ giữ quyền cũ cho tới khi đăng nhập lại.</string>
+    <string name="user_lock_msg">Tài khoản của %1$s sẽ không đăng nhập được nữa cho tới khi được mở lại.</string>
+    <string name="user_unlock_msg">Tài khoản của %1$s sẽ đăng nhập được trở lại.</string>
+    <string name="user_status_changed">Đã đổi trạng thái tài khoản</string>
+    <string name="user_reset_msg">Mật khẩu của %1$s sẽ được đặt lại thành mật khẩu tạm. Bạn cần đọc mật khẩu này cho họ và nhắc họ đổi ngay sau khi đăng nhập.\n\nMật khẩu tạm: %2$s</string>
+    <string name="user_reset_done_title">Đã đặt lại mật khẩu</string>
+    <string name="user_reset_done_msg">Tài khoản: %1$s\nMật khẩu tạm: %2$s\n\nMật khẩu này chỉ hiện một lần. Hãy đọc cho người dùng ngay bây giờ.</string>
+
+    <string name="audit_empty">Không có thao tác nào khớp bộ lọc.</string>
+    <string name="audit_system">Hệ thống</string>
+
+    <string name="family_readonly_title">Bạn đang xem, không sửa được</string>
+    <string name="family_cg_pending">Chưa có người nhận</string>
+    <string name="family_cg_none">Chưa có người chăm sóc được phân công</string>
+    <string name="family_cg_exp">%1$d năm kinh nghiệm chăm sóc tại nhà</string>
+    <string name="family_report_by">Người chăm sóc: %1$s</string>
+    <string name="family_no_note">Người chăm sóc không ghi thêm điều gì.</string>
+    <string name="family_contact_hint">Gọi điều phối viên theo số ghi trên hợp đồng dịch vụ.</string>
+    <string name="two_parts">%1$s · %2$s</string>
+    <string name="shift_line_three">%1$s · %2$s, %3$s</string>
+
+    <string name="availability_title">Lịch rảnh của tôi</string>
+    <string name="availability_hint">Khai khung giờ bạn nhận được ca. Đây là mong muốn để điều phối viên tham khảo, không phải cam kết — khi có việc gấp bạn vẫn có thể được mời nhận ca ngoài khung giờ này.</string>
+    <string name="availability_add_title">Thêm khung giờ</string>
+    <string name="availability_from">Từ giờ</string>
+    <string name="availability_to">Đến giờ</string>
+    <string name="availability_effective_from">Áp dụng từ ngày</string>
+    <string name="availability_add_action">Thêm khung giờ</string>
+    <string name="availability_current_title">Đang áp dụng</string>
+    <string name="availability_empty">Bạn chưa khai khung giờ nào.</string>
+    <string name="availability_close_action">Gỡ</string>
+    <string name="availability_range_fmt">%1$s đến %2$s</string>
+    <string name="availability_effective_fmt">Áp dụng từ %1$s</string>
+    <string name="availability_added">Đã thêm khung giờ rảnh</string>
+    <string name="availability_closed">Đã gỡ khung giờ</string>
+    <string name="availability_close_confirm">Gỡ khung giờ này? Khai báo cũ vẫn được lưu lại để đối chiếu. Các ca bạn đã nhận không bị ảnh hưởng.</string>
+    <string name="availability_err_time">Vui lòng chọn cả giờ bắt đầu và giờ kết thúc</string>
+    <string name="availability_err_date">Vui lòng chọn ngày bắt đầu áp dụng</string>
+
+    <string name="weekday_mon">Thứ Hai</string>
+    <string name="weekday_tue">Thứ Ba</string>
+    <string name="weekday_wed">Thứ Tư</string>
+    <string name="weekday_thu">Thứ Năm</string>
+    <string name="weekday_fri">Thứ Sáu</string>
+    <string name="weekday_sat">Thứ Bảy</string>
+    <string name="weekday_sun">Chủ Nhật</string>
+
+    <string name="leave_list_title">Đơn xin nghỉ</string>
+    <string name="leave_filter_pending">Chờ duyệt</string>
+    <string name="leave_filter_approved">Đã duyệt</string>
+    <string name="leave_filter_all">Tất cả</string>
+    <string name="leave_new_action">Nộp đơn xin nghỉ</string>
+    <string name="leave_empty">Không có đơn nào ở mục này.</string>
+    <string name="leave_who_fmt">%1$s · %2$s · %3$d ngày</string>
+    <string name="leave_days_fmt">%1$d ngày nghỉ</string>
+    <string name="leave_decided_fmt">%1$s bởi %2$s</string>
+    <string name="leave_form_title">Xin nghỉ</string>
+    <string name="leave_form_hint">Nghỉ phép năm và việc riêng phải xin trước. Nghỉ ốm và việc đột xuất được khai bù trong vòng 7 ngày.</string>
+    <string name="leave_type_label">Loại nghỉ</string>
+    <string name="leave_from_label">Từ ngày</string>
+    <string name="leave_to_label">Đến ngày</string>
+    <string name="leave_reason_label">Lý do</string>
+    <string name="leave_submit_action">Nộp đơn</string>
+    <string name="leave_submitted">Đã nộp đơn xin nghỉ</string>
+    <string name="leave_err_type">Vui lòng chọn loại nghỉ</string>
+    <string name="leave_err_dates">Vui lòng chọn đủ ngày bắt đầu và ngày kết thúc</string>
+    <string name="leave_err_reason">Vui lòng nhập lý do xin nghỉ</string>
+    <string name="leave_decide_title">Xử lý đơn xin nghỉ</string>
+    <string name="leave_decide_msg">%1$s xin nghỉ %2$s, lý do: %3$s</string>
+    <string name="leave_approve_action">Duyệt</string>
+    <string name="leave_reject_action">Từ chối</string>
+    <string name="leave_approved_toast">Đã duyệt đơn xin nghỉ</string>
+    <string name="leave_rejected_toast">Đã từ chối đơn xin nghỉ</string>
+    <string name="leave_cancel_action">Rút đơn</string>
+    <string name="leave_cancelled_toast">Đã rút đơn</string>
+    <string name="leave_cancel_confirm">Rút đơn xin nghỉ này?</string>
+    <string name="leave_reject_hint">Nêu rõ lý do để người xin biết đường xử lý</string>
+
+    <string name="open_shifts_title">Ca trống</string>
+    <string name="open_shifts_hint">Đây là những ca chưa có người nhận mà bạn đủ điều kiện làm. Xin nhận ca xong, điều phối viên sẽ duyệt.</string>
+    <string name="open_shifts_empty">Hiện không có ca trống nào phù hợp với bạn.</string>
+    <string name="open_shift_familiar">Đã từng chăm sóc</string>
+    <string name="open_shift_claim_action">Xin nhận ca</string>
+    <string name="open_shift_claimed_action">Đang chờ duyệt</string>
+    <string name="open_shift_meta_fmt">%1$s · %2$.1f giờ · %3$d người đang xin</string>
+    <string name="open_shift_patient_fmt">%1$s · %2$s</string>
+    <string name="open_shift_confirm_title">Xin nhận ca này?</string>
+    <string name="open_shift_confirm_msg">Đơn của bạn sẽ được gửi tới điều phối viên. Được duyệt hay không còn tuỳ vào những người cùng xin và tình hình chung.</string>
+    <string name="open_shift_claimed_toast">Đã gửi đơn xin nhận ca</string>
+
+    <string name="claim_list_title">Đơn xin nhận ca</string>
+    <string name="claim_list_hint">Các đơn của cùng một ca được xếp cạnh nhau để bạn so sánh trước khi chọn.</string>
+    <string name="claim_empty">Không có đơn nào đang chờ duyệt.</string>
+    <string name="claim_who_fmt">%1$s · %2$d năm kinh nghiệm</string>
+    <string name="claim_meta_fmt">%1$s · nộp %2$s</string>
+    <string name="claim_approve_action">Duyệt và giao ca</string>
+    <string name="claim_reject_action">Từ chối</string>
+    <string name="claim_approve_confirm">Giao ca này cho %1$s? Các đơn khác của cùng ca sẽ được đóng lại và những người đó được báo.</string>
+    <string name="claim_approved_toast">Đã giao ca cho %1$s</string>
+    <string name="claim_rejected_toast">Đã từ chối đơn</string>
+    <string name="claim_reject_hint">Nêu rõ lý do để người xin biết lần sau</string>
+
+    <string name="preference_title">Ưu tiên người chăm sóc</string>
+    <string name="preference_hint">Giữ được cùng một người chăm sóc giúp người bệnh yên tâm hơn. Đánh dấu không phân công sẽ chặn hẳn việc giao ca cho người đó, nên luôn phải nêu rõ lý do.</string>
+    <string name="preference_add_action">Thêm đánh dấu</string>
+    <string name="preference_empty">Chưa có đánh dấu nào cho người bệnh này.</string>
+    <string name="preference_revoke_action">Gỡ đánh dấu</string>
+    <string name="preference_by_fmt">Đặt bởi %1$s · %2$s</string>
+    <string name="preference_saved">Đã lưu đánh dấu</string>
+    <string name="preference_revoked">Đã gỡ đánh dấu</string>
+    <string name="preference_reason_hint">Lý do (ít nhất 10 ký tự)</string>
+    <string name="preference_revoke_hint">Vì sao gỡ đánh dấu này</string>
+    <string name="preference_pick_caregiver">Chọn người chăm sóc</string>
+    <string name="preference_pick_kind">Chọn loại đánh dấu</string>
+    <string name="preference_err_caregiver">Vui lòng chọn người chăm sóc</string>
+    <string name="preference_err_reason">Vui lòng nêu lý do rõ ràng</string>
+
+    <string name="dash_pending_title">Việc chờ duyệt</string>
+
+    <string name="dash_group_monitor">Theo dõi</string>
+    <string name="dash_group_ops">Vận hành</string>
+
+    <string name="timesheet_list_title">Bảng công</string>
+    <string name="timesheet_detail_title">Chi tiết bảng công</string>
+    <string name="timesheet_period_label">Kỳ công bắt đầu (thứ Hai)</string>
+    <string name="timesheet_generate_action">Tổng hợp kỳ công</string>
+    <string name="timesheet_empty">Chưa có bảng công nào.</string>
+    <string name="timesheet_lines_title">Các ca trong kỳ</string>
+    <string name="timesheet_lines_empty">Kỳ này không có ca nào được tính công.</string>
+    <string name="timesheet_lock_action">Chốt bảng công</string>
+    <string name="timesheet_period_fmt">%1$s đến %2$s</string>
+    <string name="timesheet_hours_fmt">%1$s giờ thường · %2$s giờ vượt</string>
+    <string name="timesheet_amount_fmt">%1$s đ</string>
+    <string name="timesheet_warning_fmt">%1$d dòng cần xem lại</string>
+    <string name="timesheet_locked_fmt">Đã chốt bởi %1$s · %2$s</string>
+    <string name="timesheet_who_fmt">%1$s · %2$s</string>
+    <string name="timesheet_line_date_fmt">%1$s · %2$s</string>
+    <string name="timesheet_line_hours_fmt">Lịch %1$s giờ · thực tế %2$s giờ · tính công %3$s giờ</string>
+    <string name="timesheet_flag_pending_fmt">%1$s — chưa có ghi chú</string>
+    <string name="timesheet_generated">Đã tổng hợp bảng công</string>
+    <string name="timesheet_locked_toast">Đã chốt bảng công</string>
+    <string name="timesheet_lock_confirm">Chốt bảng công này? Sau khi chốt sẽ không sửa được nữa. Sai sót phải xử lý bằng dòng điều chỉnh ở kỳ công sau.</string>
+    <string name="timesheet_review_title">Ghi chú đối chiếu</string>
+    <string name="timesheet_review_hint">Vì sao giờ thực tế lệch so với lịch</string>
+    <string name="timesheet_reviewed">Đã lưu ghi chú</string>
+    <string name="timesheet_err_period">Vui lòng chọn ngày bắt đầu kỳ công</string>
+
+    <string name="invoice_list_title">Hoá đơn</string>
+    <string name="invoice_detail_title">Chi tiết hoá đơn</string>
+    <string name="invoice_filter_issued">Đã phát hành</string>
+    <string name="invoice_filter_draft">Nháp</string>
+    <string name="invoice_filter_all">Tất cả</string>
+    <string name="invoice_empty">Không có hoá đơn nào ở mục này.</string>
+    <string name="invoice_lines_title">Nội dung hoá đơn</string>
+    <string name="invoice_lines_empty">Hoá đơn chưa có dòng nào. Có thể khoảng ngày chọn sai, hoặc các ca đã nằm trên hoá đơn khác.</string>
+    <string name="invoice_issue_action">Phát hành</string>
+    <string name="invoice_pay_action">Ghi nhận thanh toán</string>
+    <string name="invoice_cancel_action">Huỷ hoá đơn</string>
+    <string name="invoice_patient_fmt">%1$s · %2$s đến %3$s</string>
+    <string name="invoice_period_fmt">%1$s đến %2$s</string>
+    <string name="invoice_amount_fmt">%1$s đ</string>
+    <string name="invoice_paid_fmt">Đã nhận %1$s đ · còn lại %2$s đ</string>
+    <string name="invoice_remaining_fmt">Còn lại %1$s đ</string>
+    <string name="invoice_cancelled_fmt">Đã huỷ: %1$s</string>
+    <string name="invoice_line_calc_fmt">%1$s giờ × %2$s đ</string>
+    <string name="invoice_issue_confirm">Phát hành hoá đơn %1$s, số tiền %2$s đồng? Sau khi phát hành, nội dung sẽ khoá và gia đình nhận được thông báo.</string>
+    <string name="invoice_issued_toast">Đã phát hành hoá đơn</string>
+    <string name="invoice_cancel_hint">Vì sao huỷ hoá đơn này</string>
+    <string name="invoice_cancelled_toast">Đã huỷ hoá đơn</string>
+    <string name="invoice_pay_amount_hint">Số tiền nhận</string>
+    <string name="invoice_pay_note_hint">Ghi chú (tuỳ chọn)</string>
+    <string name="invoice_paid_toast">Đã ghi nhận thanh toán</string>
+    <string name="invoice_err_amount">Vui lòng nhập số tiền hợp lệ</string>
+
+    <string name="medication_list_title">Thuốc đang dùng</string>
+    <string name="medication_hint">Người chăm sóc chỉ ghi nhận việc cho dùng, không sửa được liều. Đổi liều phải ngừng thuốc cũ và thêm bản ghi mới, để lịch sử đã cho dùng không bị hiểu nhầm sang liều mới.</string>
+    <string name="medication_add_action">Thêm thuốc</string>
+    <string name="medication_empty">Người bệnh này chưa có thuốc nào trong danh sách.</string>
+    <string name="medication_stop_action">Ngừng thuốc</string>
+    <string name="medication_freq_fmt">%1$s · %2$s</string>
+    <string name="medication_meta_fmt">Từ %1$s · %2$s</string>
+    <string name="medication_saved">Đã thêm thuốc</string>
+    <string name="medication_stopped">Đã ngừng thuốc</string>
+    <string name="medication_stop_hint">Vì sao ngừng thuốc này</string>
+    <string name="medication_name_hint">Tên thuốc</string>
+    <string name="medication_dose_hint">Liều dùng, ví dụ 5mg</string>
+    <string name="medication_freq_hint">Cách dùng, ví dụ mỗi sáng một viên</string>
+    <string name="medication_err_required">Vui lòng nhập đủ tên thuốc, liều và cách dùng</string>
+
+    <string name="medication_record_title">Ghi nhận thuốc</string>
+    <string name="medication_record_hint">Ghi lại MỌI liều, kể cả liều không được dùng. Liều không có bản ghi là một khoảng trống trong hồ sơ, không phải bằng chứng rằng không có gì xảy ra.</string>
+    <string name="medication_record_empty">Ca này không có thuốc nào phải dùng.</string>
+    <string name="medication_record_action">Ghi nhận</string>
+    <string name="medication_progress_fmt">Đã ghi nhận %1$d trên %2$d thuốc</string>
+    <string name="medication_pick_status">Kết quả cho dùng</string>
+    <string name="medication_reason_hint">Lý do (bắt buộc nếu không cho dùng được)</string>
+    <string name="medication_words_hint">Lời người bệnh (nếu có)</string>
+    <string name="medication_recorded">Đã ghi nhận</string>
+
+    <string name="template_list_title">Mẫu ghi chú</string>
+    <string name="template_hint">Mẫu chỉ điền sẵn để ghi nhanh hơn. Người chăm sóc vẫn phải sửa lại cho đúng những gì đã xảy ra trong ca.</string>
+    <string name="template_add_action">Thêm mẫu</string>
+    <string name="template_empty">Chưa có mẫu ghi chú nào.</string>
+    <string name="template_retire_action">Ngừng dùng</string>
+    <string name="template_scope_all">Mọi dịch vụ</string>
+    <string name="template_saved">Đã thêm mẫu</string>
+    <string name="template_retired">Đã ngừng dùng mẫu</string>
+    <string name="template_retire_hint">Vì sao ngừng dùng mẫu này</string>
+    <string name="template_title_hint">Tên mẫu, ví dụ Ổn định</string>
+    <string name="template_body_hint">Nội dung mẫu</string>
+    <string name="template_pick_title">Chọn mẫu ghi chú</string>
+    <string name="template_pick_action">Chọn mẫu</string>
+    <string name="template_none_for_shift">Chưa có mẫu nào dùng được cho ca này.</string>
+
+    <string name="reminder_run_action">Chạy nhắc việc</string>
+    <string name="reminder_result_title">Kết quả nhắc việc</string>
+    <string name="reminder_result_msg">Đã gửi %1$d nhắc việc.\n\nBỏ qua %2$d: %3$d đã nhắc trước đó, %4$d quá hạn mức trong ngày, %5$d hoãn lại vì ngoài giờ làm việc.\n\nBỏ qua không phải là lỗi — đó là cách giữ cho thông báo còn có người đọc.</string>
+
+    <string name="feedback_list_title">Đánh giá của gia đình</string>
+    <string name="feedback_list_hint">Điểm thấp là việc cần xem, không phải kết luận về người chăm sóc. Một lượt đánh giá đơn lẻ không đủ để đánh giá một người.</string>
+    <string name="feedback_filter_attention">Cần xem</string>
+    <string name="feedback_filter_new">Chưa xem</string>
+    <string name="feedback_filter_all">Tất cả</string>
+    <string name="feedback_empty">Không có đánh giá nào ở mục này.</string>
+    <string name="feedback_rating_fmt">%1$d sao · %2$s</string>
+    <string name="feedback_meta_fmt">Ca ngày %1$s · %2$s</string>
+    <string name="feedback_handled_fmt">%1$s bởi %2$s</string>
+    <string name="feedback_handle_title">Xử lý đánh giá</string>
+    <string name="feedback_ack_action">Tiếp nhận</string>
+    <string name="feedback_resolve_action">Đánh dấu đã xử lý</string>
+    <string name="feedback_handle_hint">Đã làm gì để xử lý việc này</string>
+    <string name="feedback_handled_toast">Đã cập nhật đánh giá</string>
+
+    <string name="feedback_form_title">Đánh giá ca chăm sóc</string>
+    <string name="feedback_form_hint">Đánh giá gắn với đúng ca này. Từ 3 sao trở xuống xin bạn viết vài dòng, để điều phối viên biết cần xử lý điều gì.</string>
+    <string name="feedback_rating_label">Mức hài lòng</string>
+    <string name="feedback_comment_label">Nhận xét</string>
+    <string name="feedback_submit_action">Gửi đánh giá</string>
+    <string name="feedback_submitted">Cảm ơn bạn đã gửi đánh giá</string>
+    <string name="feedback_updated">Đã cập nhật đánh giá</string>
+    <string name="feedback_err_rating">Vui lòng chọn mức hài lòng</string>
+    <string name="feedback_rate_action">Đánh giá ca này</string>
+    <string name="feedback_star_fmt">%1$d sao</string>
+
+    <string name="alerts_title">Việc cần chú ý</string>
+    <string name="alerts_hint">Tất cả mục dưới đây là GỢI Ý THEO DÕI dựa trên số liệu đã ghi, không phải chẩn đoán. Đây là công cụ vận hành, không thay được đánh giá của người có chuyên môn.</string>
+    <string name="alerts_trend_section">Chỉ số cần theo dõi</string>
+    <string name="alerts_trend_empty">Không có chỉ số nào bất thường.</string>
+    <string name="alerts_fall_section">Nguy cơ té ngã cao</string>
+    <string name="alerts_fall_empty">Không có hồ sơ nào ở mức nguy cơ cao.</string>
+    <string name="trend_patient_fmt">%1$s · %2$s</string>
+
+    <string name="insights_title">Phân tích hồ sơ</string>
+    <string name="insights_hint">Số liệu suy ra từ những gì đã ghi trong hệ thống. Dùng để xếp thứ tự ưu tiên thăm khám và nhắc dự phòng, KHÔNG dùng để từ chối nhận chăm sóc.</string>
+    <string name="insights_fall_title">Nguy cơ té ngã</string>
+    <string name="insights_trend_title">Chỉ số cần theo dõi</string>
+    <string name="insights_trend_empty">Không có chỉ số nào bất thường.</string>
+    <string name="insights_action">Xem phân tích hồ sơ</string>
+
+    <string name="suggest_title">Gợi ý phân công</string>
+    <string name="suggest_hint">Đây chỉ là gợi ý. Hệ thống không biết những chuyện nằm ngoài dữ liệu, nên quyết định cuối vẫn là của bạn. Đơn giá không nằm trong công thức xếp hạng.</string>
+    <string name="suggest_empty">Không có ai đủ điều kiện cho ca này.</string>
+    <string name="suggest_action">Xem gợi ý</string>
+    <string name="suggest_score_fmt">%1$d điểm</string>
+
+    <string name="forecast_title">Dự báo nhân sự</string>
+    <string name="forecast_hint">Cho thấy nếu mọi thứ giữ nguyên thì tuần nào sẽ thiếu người. Không phải dự đoán tương lai.</string>
+    <string name="forecast_assumptions">Giả định: chỉ tính ca ĐÃ TẠO nên thiếu hụt thật có thể lớn hơn; mỗi người nhận tối đa 40 giờ một tuần, đây là mức trần chứ không phải mức trung bình thực tế; chỉ trừ nghỉ phép ĐÃ DUYỆT. Con số thiếu hụt không được dùng để ép ai nhận thêm ca vượt giới hạn giờ.</string>
+    <string name="forecast_empty">Chưa có ca nào trong khoảng thời gian này.</string>
+    <string name="forecast_week_fmt">%1$s đến %2$s</string>
+    <string name="forecast_demand_fmt">%1$d ca · %2$s giờ · %3$d ca chưa có người</string>
+    <string name="forecast_gap_fmt">Chưa có người: %1$s giờ · Năng lực còn lại: %2$s giờ</string>
+    <string name="forecast_short">Thiếu người</string>
+    <string name="forecast_ok">Đủ người</string>
+
+    <string name="live_title">Ca đang diễn ra</string>
+    <string name="live_in_progress_fmt">%1$s đang chăm sóc · bắt đầu lúc %2$s</string>
+    <string name="live_progress_fmt">Đã xong %1$d trên %2$d công việc (%3$d%%)</string>
+    <string name="live_next_fmt">Chưa có ca nào đang diễn ra. Ca tiếp theo: %1$s</string>
+    <string name="live_none">Chưa có ca nào đang diễn ra.</string>
+
+    <string name="nav_audit">Nhật ký</string>
+    <string name="nav_services">Dịch vụ</string>
+    <string name="nav_reports">Báo cáo</string>
+    <string name="nav_accounts">Tài khoản</string>
+</resources>

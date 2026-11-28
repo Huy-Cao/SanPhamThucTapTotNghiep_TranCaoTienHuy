@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:paddingTop="@dimen/space_m"
+    android:paddingBottom="@dimen/space_m">
+
+    <ImageView
+        android:id="@+id/iv_cg_avatar"
+        android:layout_width="@dimen/avatar_s"
+        android:layout_height="@dimen/avatar_s"
+        android:background="@drawable/bg_circle"
+        android:backgroundTint="?attr/colorSecondaryContainer"
+        android:padding="@dimen/space_s"
+        android:src="@drawable/ic_person"
+        app:tint="?attr/colorOnSecondaryContainer"
+        android:contentDescription="@string/cd_avatar" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/space_m"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_cg_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:ellipsize="end"
+            style="@style/Text.ItemTitle"
+            tools:text="Lê Văn An" />
+
+        <TextView
+            android:id="@+id/tv_cg_meta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Text.Caption"
+            tools:text="CG0001 · 5 năm · 3 kỹ năng" />
+
+        <LinearLayout
+            android:id="@+id/row_cg_warning"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xs"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <ImageView
+                android:layout_width="@dimen/icon_xs"
+                android:layout_height="@dimen/icon_xs"
+                android:src="@drawable/ic_warning"
+                app:tint="@color/severity_medium"
+                android:importantForAccessibility="no" />
+
+            <TextView
+                android:id="@+id/tv_cg_warning"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="@dimen/space_xs"
+                style="@style/Text.Caption"
+                android:textColor="@color/severity_medium"
+                tools:text="Chứng chỉ hết hạn sau 12 ngày" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_cg_status"
+        style="@style/StatusPill"
+        android:layout_marginStart="@dimen/space_s"
+        android:backgroundTint="@color/status_completed_bg"
+        android:textColor="@color/status_completed"
+        app:drawableStartCompat="@drawable/ic_check_circle"
+        app:drawableTint="@color/status_completed"
+        android:text="@string/profile_status_available" />
+</LinearLayout>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:paddingTop="@dimen/space_m"
+    android:paddingBottom="@dimen/space_m">
+
+    <ImageView
+        android:layout_width="@dimen/avatar_xs"
+        android:layout_height="@dimen/avatar_xs"
+        android:background="@drawable/bg_circle"
+        android:backgroundTint="?attr/colorTertiaryContainer"
+        android:padding="6dp"
+        android:src="@drawable/ic_person"
+        app:tint="?attr/colorOnTertiaryContainer"
+        android:importantForAccessibility="no" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/space_m"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tv_contact_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:maxLines="1"
+                android:ellipsize="end"
+                style="@style/Text.ItemTitle"
+                tools:text="Nguyễn Thị Hoa" />
+
+            <TextView
+                android:id="@+id/tv_contact_primary"
+                style="@style/StatusPill"
+                android:layout_marginStart="@dimen/space_s"
+                android:backgroundTint="?attr/colorPrimaryContainer"
+                android:textColor="?attr/colorOnPrimaryContainer"
+                android:text="@string/contact_primary_badge"
+                app:drawableStartCompat="@drawable/ic_check"
+                app:drawableTint="?attr/colorOnPrimaryContainer" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_contact_meta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Text.Caption"
+            tools:text="Con gái · 0900000021" />
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_contact_call"
+        style="@style/Widget.Material3.Button.IconButton.Filled.Tonal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:icon="@drawable/ic_call"
+        android:contentDescription="@string/cd_call" />
+</LinearLayout>

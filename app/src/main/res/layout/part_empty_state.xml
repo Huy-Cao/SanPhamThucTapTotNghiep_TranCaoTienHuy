@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/empty_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:paddingTop="@dimen/space_xxl"
+    android:paddingBottom="@dimen/space_xxl"
+    android:paddingStart="@dimen/space_xl"
+    android:paddingEnd="@dimen/space_xl">
+
+    <ImageView
+        android:id="@+id/empty_icon"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_circle"
+        android:backgroundTint="?attr/colorSurfaceContainerHigh"
+        android:padding="@dimen/space_l"
+        android:src="@drawable/ic_calendar"
+        app:tint="?attr/colorOutline"
+        android:importantForAccessibility="no" />
+
+    <TextView
+        android:id="@+id/empty_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_m"
+        style="@style/Text.ItemTitle"
+        tools:text="Chưa có ca nào" />
+
+    <TextView
+        android:id="@+id/empty_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_xs"
+        android:gravity="center"
+        style="@style/Text.Caption"
+        tools:text="Ca được sinh ra từ kế hoạch chăm sóc. Hãy duyệt yêu cầu dịch vụ trước." />
+</LinearLayout>

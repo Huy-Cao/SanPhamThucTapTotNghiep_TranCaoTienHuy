@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <color name="brand_primary">#7FD6C6</color>
+    <color name="brand_on_primary">#00382F</color>
+    <color name="brand_primary_container">#005348</color>
+    <color name="brand_on_primary_container">#C8EDE6</color>
+
+    <color name="brand_secondary">#A4CBE3</color>
+    <color name="brand_on_secondary">#0A3348</color>
+    <color name="brand_secondary_container">#264A60</color>
+    <color name="brand_on_secondary_container">#D3E8F5</color>
+
+    <color name="brand_tertiary">#F0B48A</color>
+    <color name="brand_on_tertiary">#4F2400</color>
+    <color name="brand_tertiary_container">#6E3A18</color>
+    <color name="brand_on_tertiary_container">#FBE2D0</color>
+
+    <color name="surface">#0F1614</color>
+    <color name="surface_container">#1A2220</color>
+    <color name="surface_container_high">#242C2A</color>
+    <color name="surface_container_highest">#2E3735</color>
+    <color name="on_surface">#DFE5E2</color>
+    <color name="on_surface_variant">#BFCBC7</color>
+    <color name="outline">#89968F</color>
+    <color name="outline_variant">#414B48</color>
+    <color name="scrim">#99000000</color>
+
+    <color name="error">#FFB4AB</color>
+    <color name="on_error">#690005</color>
+    <color name="error_container">#93000A</color>
+    <color name="on_error_container">#FFDAD6</color>
+
+    <color name="status_created">#FFDF9E</color>
+    <color name="status_created_bg">#4A3400</color>
+    <color name="status_assigned">#FFDF9E</color>
+    <color name="status_assigned_bg">#4A3400</color>
+    <color name="status_accepted">#9CCDEA</color>
+    <color name="status_accepted_bg">#123A54</color>
+    <color name="status_in_progress">#7FD6C6</color>
+    <color name="status_in_progress_bg">#005348</color>
+    <color name="status_completed">#A9DCA4</color>
+    <color name="status_completed_bg">#17441D</color>
+    <color name="status_cancelled">#C3CCC9</color>
+    <color name="status_cancelled_bg">#39423F</color>
+
+    <color name="severity_low">#A9DCA4</color>
+    <color name="severity_low_bg">#17441D</color>
+    <color name="severity_medium">#FFDF9E</color>
+    <color name="severity_medium_bg">#4A3400</color>
+    <color name="severity_high">#FFB784</color>
+    <color name="severity_high_bg">#6B2C00</color>
+    <color name="severity_critical">#FFB4AB</color>
+    <color name="severity_critical_bg">#7A1610</color>
+
+    <color name="condition_stable">#A9DCA4</color>
+    <color name="condition_stable_bg">#17441D</color>
+    <color name="condition_improved">#9CCDEA</color>
+    <color name="condition_improved_bg">#123A54</color>
+    <color name="condition_worse">#FFB784</color>
+    <color name="condition_worse_bg">#6B2C00</color>
+    <color name="condition_critical">#FFB4AB</color>
+    <color name="condition_critical_bg">#7A1610</color>
+
+    <color name="callout_info">#9CCDEA</color>
+    <color name="callout_info_bg">#16303F</color>
+    <color name="callout_warning">#FFDF9E</color>
+    <color name="callout_warning_bg">#3A2A00</color>
+    <color name="callout_danger">#FFB4AB</color>
+    <color name="callout_danger_bg">#3E1310</color>
+    <color name="callout_success">#A9DCA4</color>
+    <color name="callout_success_bg">#153A19</color>
+</resources>

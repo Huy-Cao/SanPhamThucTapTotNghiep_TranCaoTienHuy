@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingTop="@dimen/space_s"
+    android:paddingBottom="@dimen/space_s">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_ivl_desc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Text.Body"
+            tools:text="Chăm sóc người cao tuổi · 03/03/2025 · 08:00 – 12:00" />
+
+        <TextView
+            android:id="@+id/tv_ivl_calc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Text.Caption"
+            tools:text="4,0 giờ × 100.000 đ" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_ivl_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        style="@style/Text.ItemTitle"
+        tools:text="400.000 đ" />
+</LinearLayout>

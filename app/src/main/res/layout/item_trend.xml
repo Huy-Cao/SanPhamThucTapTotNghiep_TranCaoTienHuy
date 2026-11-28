@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:paddingTop="@dimen/space_m"
+    android:paddingBottom="@dimen/space_m">
+
+    <View
+        android:id="@+id/bar_trend"
+        android:layout_width="4dp"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_pill"
+        android:backgroundTint="@color/severity_high" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/space_m"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tv_trend_patient"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                style="@style/Text.ItemTitle"
+                tools:text="Nguyễn Thị Lan · Huyết áp tâm thu" />
+
+            <TextView
+                android:id="@+id/tv_trend_severity"
+                style="@style/StatusPill"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="Nên theo dõi" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_trend_message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Text.Body"
+            tools:text="Huyết áp tâm thu 3 lần đo gần nhất trung bình 150 mmHg, tăng khoảng 30 mmHg so với mức thường ngày." />
+
+        <TextView
+            android:id="@+id/tv_trend_evidence"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Text.Caption"
+            tools:text="Đo 28/08 08:00: 148 mmHg" />
+    </LinearLayout>
+</LinearLayout>

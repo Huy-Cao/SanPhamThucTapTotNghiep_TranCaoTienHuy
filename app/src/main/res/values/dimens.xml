@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_s">8dp</dimen>
+    <dimen name="space_m">12dp</dimen>
+    <dimen name="space_l">16dp</dimen>
+    <dimen name="space_xl">24dp</dimen>
+    <dimen name="space_xxl">32dp</dimen>
+
+    <dimen name="screen_padding">16dp</dimen>
+
+    <dimen name="radius_s">8dp</dimen>
+    <dimen name="radius_m">12dp</dimen>
+    <dimen name="radius_l">16dp</dimen>
+    <dimen name="radius_xl">28dp</dimen>
+    <dimen name="radius_full">100dp</dimen>
+
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="pill_radius">100dp</dimen>
+
+    <dimen name="avatar_xs">28dp</dimen>
+    <dimen name="avatar_s">40dp</dimen>
+    <dimen name="avatar_m">56dp</dimen>
+    <dimen name="avatar_l">88dp</dimen>
+
+    <dimen name="icon_xs">14dp</dimen>
+    <dimen name="icon_s">16dp</dimen>
+    <dimen name="icon_m">24dp</dimen>
+    <dimen name="icon_l">32dp</dimen>
+
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="touch_target">48dp</dimen>
+    <dimen name="list_bottom_padding">96dp</dimen>
+
+    <dimen name="list_bottom_padding_fab">160dp</dimen>
+
+    <dimen name="fab_above_bottom_nav">88dp</dimen>
+    <dimen name="sheet_bottom_padding">120dp</dimen>
+
+    <dimen name="callout_bar">4dp</dimen>
+</resources>

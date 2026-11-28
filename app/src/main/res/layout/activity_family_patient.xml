@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fitsSystemWindows="true"
+        app:elevation="0dp">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            style="@style/TopBar.NoBack"
+            app:title="@string/family_title"
+            app:menu="@menu/menu_notifications" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"
+        android:clipToPadding="false"
+        android:paddingStart="@dimen/screen_padding"
+        android:paddingEnd="@dimen/screen_padding"
+        android:paddingBottom="@dimen/list_bottom_padding">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Card.Base"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_s"
+                app:cardBackgroundColor="?attr/colorPrimaryContainer">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:padding="@dimen/space_l">
+
+                    <ImageView
+                        android:layout_width="@dimen/avatar_m"
+                        android:layout_height="@dimen/avatar_m"
+                        android:background="@drawable/bg_circle"
+                        android:backgroundTint="?attr/colorSurface"
+                        android:padding="@dimen/space_m"
+                        android:src="@drawable/ic_person"
+                        app:tint="?attr/colorPrimary"
+                        android:contentDescription="@string/cd_avatar" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="@dimen/space_l"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tv_fam_patient_name"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            style="@style/Text.ScreenTitle"
+                            android:textColor="?attr/colorOnPrimaryContainer"
+                            tools:text="Nguyễn Văn Tâm" />
+
+                        <TextView
+                            android:id="@+id/tv_fam_patient_meta"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            style="@style/Text.Body"
+                            android:textColor="?attr/colorOnPrimaryContainer"
+                            android:alpha="0.85"
+                            tools:text="Cha · 81 tuổi · đang được chăm sóc" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l"
+                android:layout_marginBottom="@dimen/space_m"
+                android:text="@string/family_next_shift"
+                style="@style/Text.SectionTitle" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_live_shift"
+                style="@style/Card.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_l">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        style="@style/Text.SectionTitle"
+                        android:text="@string/live_title" />
+
+                    <TextView
+                        android:id="@+id/tv_live_main"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        style="@style/Text.Body"
+                        tools:text="Lê Văn An đang chăm sóc · bắt đầu lúc 08:05" />
+
+                    <TextView
+                        android:id="@+id/tv_live_progress"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        style="@style/Text.Caption"
+                        tools:text="Đã xong 2 trên 4 công việc (50%)" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_next_shift"
+                style="@style/Card.Clickable"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_l">
+
+                    <TextView
+                        android:id="@+id/tv_fam_next_time"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        style="@style/Text.Display"
+                        tools:text="Hôm nay, 14:00" />
+
+                    <TextView
+                        android:id="@+id/tv_fam_next_service"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        style="@style/Text.Body"
+                        tools:text="Chăm sóc người cao tuổi · 4 giờ" />
+
+                    <View style="@style/Divider" android:layout_marginTop="@dimen/space_l" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_l"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="@dimen/avatar_s"
+                            android:layout_height="@dimen/avatar_s"
+                            android:background="@drawable/bg_circle"
+                            android:backgroundTint="?attr/colorSecondaryContainer"
+                            android:padding="@dimen/space_s"
+                            android:src="@drawable/ic_person"
+                            app:tint="?attr/colorOnSecondaryContainer"
+                            android:contentDescription="@string/cd_avatar" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="@dimen/space_m"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="@string/family_caregiver_title"
+                                style="@style/Text.Caption" />
+
+                            <TextView
+                                android:id="@+id/tv_fam_caregiver"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                style="@style/Text.ItemTitle"
+                                tools:text="Trần Thị Bình" />
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="@dimen/icon_m"
+                            android:layout_height="@dimen/icon_m"
+                            android:src="@drawable/ic_chevron_right"
+                            app:tint="?attr/colorOutline"
+                            android:importantForAccessibility="no" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l"
+                android:layout_marginBottom="@dimen/space_m"
+                android:text="@string/family_recent_report"
+                style="@style/Text.SectionTitle" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_recent_report"
+                style="@style/Card.Clickable"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_l">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:id="@+id/tv_fam_report_date"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            style="@style/Text.Caption"
+                            tools:text="Hôm qua, 08:00–12:00" />
+
+                        <TextView
+                            android:id="@+id/tv_fam_condition"
+                            style="@style/StatusPill"
+                            android:backgroundTint="@color/condition_stable_bg"
+                            android:textColor="@color/condition_stable"
+                            app:drawableStartCompat="@drawable/ic_check_circle"
+                            app:drawableTint="@color/condition_stable"
+                            android:text="@string/record_condition_stable" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tv_fam_report_note"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_s"
+                        android:maxLines="3"
+                        android:ellipsize="end"
+                        style="@style/Text.Body"
+                        tools:text="Bác ăn hết suất trưa, có đi lại quanh nhà khoảng 15 phút. Buổi chiều bác than hơi mệt nên đã cho nghỉ sớm." />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_contact_coordinator"
+                style="@style/Button.Outline"
+                android:layout_width="match_parent"
+                android:layout_marginTop="@dimen/space_l"
+                app:icon="@drawable/ic_call"
+                android:text="@string/family_contact_coordinator" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        app:menu="@menu/menu_family_bottom"
+        app:labelVisibilityMode="labeled" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

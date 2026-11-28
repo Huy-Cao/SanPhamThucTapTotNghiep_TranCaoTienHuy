@@ -1,0 +1,165 @@
+<resources>
+    <string name="app_name">Chăm sóc tại nhà</string>
+
+    <string name="action_back">Quay lại</string>
+    <string name="action_save">Lưu</string>
+    <string name="action_cancel">Huỷ</string>
+    <string name="action_confirm">Xác nhận</string>
+    <string name="action_send">Gửi</string>
+    <string name="action_close">Đóng</string>
+    <string name="label_optional">Không bắt buộc</string>
+    <string name="label_required">Bắt buộc</string>
+
+    <string name="login_welcome">Xin chào</string>
+    <string name="login_subtitle">Đăng nhập để xem ca chăm sóc của bạn</string>
+    <string name="login_username">Tên đăng nhập</string>
+    <string name="login_password">Mật khẩu</string>
+    <string name="login_remember">Ghi nhớ đăng nhập</string>
+    <string name="login_forgot">Quên mật khẩu?</string>
+    <string name="login_button">Đăng nhập</string>
+
+    <string name="home_greeting">Chào buổi sáng,</string>
+    <string name="home_today_shifts">Ca hôm nay</string>
+    <string name="home_upcoming">Ca sắp tới</string>
+    <string name="home_pending_invites">Ca chờ bạn xác nhận</string>
+    <string name="home_stat_this_week">Ca tuần này</string>
+    <string name="home_stat_hours">Giờ đã làm</string>
+    <string name="home_stat_completed">Đã hoàn thành</string>
+    <string name="home_empty">Hôm nay bạn không có ca nào.</string>
+
+    <string name="nav_schedule">Lịch</string>
+    <string name="nav_shifts">Ca của tôi</string>
+    <string name="nav_notifications">Thông báo</string>
+    <string name="nav_profile">Cá nhân</string>
+
+    <string name="shift_detail_title">Chi tiết ca</string>
+    <string name="shift_patient">Người bệnh</string>
+    <string name="shift_time">Thời gian</string>
+    <string name="shift_address">Địa chỉ</string>
+    <string name="shift_service">Dịch vụ</string>
+    <string name="shift_contact">Người liên hệ</string>
+    <string name="shift_tasks_preview">Công việc cần làm</string>
+    <string name="shift_note_from_coordinator">Ghi chú từ điều phối viên</string>
+    <string name="shift_accept">Nhận ca</string>
+    <string name="shift_reject">Từ chối</string>
+    <string name="shift_check_in">Bắt đầu ca</string>
+    <string name="shift_call_family">Gọi người nhà</string>
+    <string name="shift_view_handover">Xem bàn giao ca trước</string>
+
+    <string name="reject_title">Từ chối ca này?</string>
+    <string name="reject_desc">Điều phối viên sẽ nhận được thông báo và phân công người khác.</string>
+    <string name="reject_reason_label">Lý do từ chối</string>
+    <string name="reject_reason_personal">Bận việc cá nhân</string>
+    <string name="reject_reason_health">Vấn đề sức khoẻ</string>
+    <string name="reject_reason_distance">Quá xa nơi ở</string>
+    <string name="reject_reason_conflict">Trùng lịch ca khác</string>
+    <string name="reject_reason_other">Lý do khác</string>
+    <string name="reject_reason_hint">Mô tả thêm để điều phối viên nắm được</string>
+    <string name="reject_confirm">Xác nhận từ chối</string>
+
+    <string name="checklist_title">Công việc trong ca</string>
+    <string name="checklist_progress">Đã xong 2/4 công việc</string>
+    <string name="checklist_mandatory">Bắt buộc</string>
+    <string name="checklist_note_hint">Ghi chú cho công việc này</string>
+    <string name="checklist_finish">Kết thúc ca</string>
+    <string name="checklist_report_incident">Báo sự cố</string>
+
+    <string name="record_title">Ghi nhận tình trạng</string>
+    <string name="record_condition">Tình trạng người bệnh</string>
+    <string name="record_condition_stable">Ổn định</string>
+    <string name="record_condition_improved">Tiến triển tốt</string>
+    <string name="record_condition_worse">Xấu đi</string>
+    <string name="record_condition_critical">Nguy kịch</string>
+    <string name="record_vitals">Chỉ số sinh tồn</string>
+    <string name="record_vitals_optional">Đo được chỉ số nào thì nhập chỉ số đó</string>
+    <string name="record_bp_systolic">Huyết áp tâm thu</string>
+    <string name="record_bp_diastolic">Huyết áp tâm trương</string>
+    <string name="record_pulse">Mạch</string>
+    <string name="record_temperature">Nhiệt độ</string>
+    <string name="record_note">Ghi chú về ca</string>
+    <string name="record_note_hint">Ví dụ: người bệnh ăn hết suất, có than mệt buổi chiều.</string>
+    <string name="record_submit">Hoàn tất và kết thúc ca</string>
+
+    <string name="voice_note_action">Đọc ghi chú</string>
+    <string name="voice_listening">Đang nghe, hãy nói…</string>
+    <string name="voice_review_title">Xem lại nội dung máy nghe được</string>
+    <string name="voice_review_msg">Máy nhận dạng có thể nghe nhầm tên thuốc hoặc số liều. Hãy đọc lại và sửa cho đúng trước khi lưu.</string>
+    <string name="voice_low_confidence">Máy nghe không rõ lắm. Hãy đọc kỹ lại nội dung bên dưới.</string>
+
+    <string name="device_read_action">Đọc từ máy đo</string>
+    <string name="device_reading">Đang kết nối máy đo…</string>
+    <string name="device_pick_title">Chọn lần đo</string>
+    <string name="device_pick_msg">Máy đo giữ lại vài lần đo gần nhất. Hãy chọn đúng lần vừa thực hiện.</string>
+
+    <string name="location_reason_hint">Lý do vị trí không khớp</string>
+    <string name="location_needs_reason">Vị trí không khớp với nhà người bệnh. Hãy ghi một dòng lý do — bản ghi không có lời giải thích sẽ bất lợi cho chính bạn khi cần đối chiếu.</string>
+    <string name="location_no_permission">Ứng dụng chưa được cấp quyền vị trí. Ca vẫn bắt đầu được, nhưng bản ghi sẽ ghi là không lấy được vị trí.</string>
+
+    <string name="incident_title">Báo cáo sự cố</string>
+    <string name="incident_type">Loại sự cố</string>
+    <string name="incident_type_fall">Té ngã</string>
+    <string name="incident_type_fever">Sốt</string>
+    <string name="incident_type_dizziness">Chóng mặt</string>
+    <string name="incident_type_medication">Quên uống thuốc</string>
+    <string name="incident_type_other">Khác</string>
+    <string name="incident_severity">Mức độ nghiêm trọng</string>
+    <string name="incident_severity_low">Nhẹ</string>
+    <string name="incident_severity_medium">Trung bình</string>
+    <string name="incident_severity_high">Nặng</string>
+    <string name="incident_severity_critical">Nguy kịch</string>
+    <string name="incident_time">Thời điểm xảy ra</string>
+    <string name="incident_desc">Mô tả diễn biến</string>
+    <string name="incident_desc_hint">Chuyện gì đã xảy ra, bạn đã xử lý thế nào?</string>
+    <string name="incident_photo">Thêm ảnh</string>
+    <string name="incident_submit">Gửi báo cáo</string>
+    <string name="incident_urgent_hint">Sự cố mức Nặng trở lên sẽ báo ngay cho điều phối viên.</string>
+
+    <string name="handover_title">Bàn giao ca</string>
+    <string name="handover_from">Từ ca</string>
+    <string name="handover_completed">Đã hoàn thành</string>
+    <string name="handover_pending">Còn tồn lại</string>
+    <string name="handover_note">Dặn dò cho ca sau</string>
+    <string name="handover_note_hint">Điều gì người nhận ca tiếp theo cần biết?</string>
+    <string name="handover_submit">Gửi bàn giao</string>
+    <string name="handover_acknowledge">Tôi đã đọc bàn giao</string>
+
+    <string name="notif_title">Thông báo</string>
+    <string name="notif_mark_all">Đánh dấu đã đọc</string>
+    <string name="notif_empty">Chưa có thông báo nào.</string>
+
+    <string name="profile_title">Hồ sơ của tôi</string>
+    <string name="profile_status">Trạng thái làm việc</string>
+    <string name="profile_status_available">Sẵn sàng nhận ca</string>
+    <string name="profile_status_busy">Đang bận</string>
+    <string name="profile_status_leave">Đang nghỉ phép</string>
+    <string name="profile_skills">Kỹ năng</string>
+    <string name="profile_certificates">Chứng chỉ</string>
+    <string name="profile_edit">Sửa thông tin</string>
+    <string name="profile_change_password">Đổi mật khẩu</string>
+    <string name="profile_history">Lịch sử ca đã làm</string>
+    <string name="profile_login_name">Tên đăng nhập</string>
+    <string name="profile_address_full">Địa chỉ</string>
+    <string name="profile_logout">Đăng xuất</string>
+    <string name="profile_expiring">Sắp hết hạn</string>
+
+    <string name="cd_avatar">Ảnh đại diện</string>
+    <string name="cd_back">Nút quay lại</string>
+    <string name="cd_more">Thêm tuỳ chọn</string>
+    <string name="cd_call">Gọi điện</string>
+
+    <string name="profile_edit_title">Sửa thông tin cá nhân</string>
+    <string name="profile_full_name">Họ và tên</string>
+    <string name="profile_phone">Số điện thoại</string>
+    <string name="profile_phone_helper">Số này được dùng để liên lạc khi có sự cố trong ca</string>
+    <string name="profile_address">Địa chỉ (số nhà, đường)</string>
+    <string name="profile_province">Tỉnh / Thành phố</string>
+    <string name="profile_district">Quận / Huyện</string>
+    <string name="profile_avatar">Đường dẫn ảnh đại diện</string>
+    <string name="profile_avatar_helper">Để trống nếu chưa có ảnh</string>
+    <string name="profile_readonly_section">Thông tin không sửa được ở đây</string>
+    <string name="profile_username">Tên đăng nhập</string>
+    <string name="profile_email">Email</string>
+    <string name="profile_readonly_title">Vì sao hai mục trên bị khoá</string>
+    <string name="profile_readonly_msg">Tên đăng nhập và email là thứ hệ thống dùng để xác định bạn khi đăng nhập và khi đặt lại mật khẩu. Nếu cần đổi, hãy liên hệ quản trị viên. Vai trò và trạng thái tài khoản cũng do quản trị viên quản lý.</string>
+    <string name="profile_saved">Đã lưu thông tin cá nhân</string>
+</resources>

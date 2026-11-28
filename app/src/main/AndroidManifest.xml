@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.BLUETOOTH"
+        android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"
+        android:maxSdkVersion="30" />
+
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="false" />
+    <uses-feature android:name="android.hardware.location" android:required="false" />
+
+    <queries>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".HomeCareApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Appchamsocbenhnhan"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Appchamsocbenhnhan.Auth"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.caregiver.CaregiverHomeActivity" />
+        <activity android:name=".ui.caregiver.ShiftListActivity" />
+        <activity android:name=".ui.caregiver.ShiftDetailActivity" />
+        <activity
+            android:name=".ui.caregiver.ShiftChecklistActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.caregiver.CareRecordActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.caregiver.IncidentReportActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.caregiver.HandoverActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.caregiver.CaregiverProfileActivity" />
+
+        <activity android:name=".ui.coordinator.CoordinatorDashboardActivity" />
+        <activity android:name=".ui.coordinator.ScheduleCalendarActivity" />
+        <activity android:name=".ui.coordinator.AssignCaregiverActivity" />
+        <activity
+            android:name=".ui.coordinator.PatientListActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.coordinator.PatientFormActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.coordinator.PatientDetailActivity" />
+        <activity
+            android:name=".ui.coordinator.ContactFormActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.coordinator.AssessmentFormActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.coordinator.RequestFormActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity android:name=".ui.coordinator.RequestListActivity" />
+        <activity android:name=".ui.coordinator.RequestDetailActivity" />
+        <activity
+            android:name=".ui.coordinator.CarePlanFormActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.coordinator.ShiftFormActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity android:name=".ui.coordinator.CareAlertsActivity" />
+        <activity android:name=".ui.coordinator.PatientInsightsActivity" />
+        <activity android:name=".ui.coordinator.AssignmentSuggestionActivity" />
+        <activity android:name=".ui.coordinator.StaffingForecastActivity" />
+
+        <activity
+            android:name=".ui.coordinator.NoteTemplateListActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.coordinator.FeedbackListActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.family.FeedbackFormActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity android:name=".ui.coordinator.TimesheetListActivity" />
+        <activity android:name=".ui.coordinator.TimesheetDetailActivity" />
+        <activity android:name=".ui.coordinator.InvoiceListActivity" />
+        <activity
+            android:name=".ui.coordinator.InvoiceDetailActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.coordinator.MedicationListActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.caregiver.MedicationRecordActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.caregiver.AvailabilityActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.caregiver.LeaveFormActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.caregiver.OpenShiftsActivity" />
+        <activity android:name=".ui.coordinator.LeaveListActivity" />
+        <activity android:name=".ui.coordinator.ClaimListActivity" />
+        <activity
+            android:name=".ui.coordinator.PatientPreferenceActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity android:name=".ui.coordinator.IncidentListActivity" />
+        <activity
+            android:name=".ui.coordinator.IncidentDetailActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity android:name=".ui.admin.UserListActivity" />
+        <activity
+            android:name=".ui.admin.UserFormActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.admin.CaregiverListActivity" />
+        <activity
+            android:name=".ui.admin.CaregiverFormActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.admin.CaregiverSkillsActivity" />
+        <activity
+            android:name=".ui.admin.CertificateFormActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.admin.ServiceTypeListActivity" />
+        <activity
+            android:name=".ui.admin.AuditLogActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity android:name=".ui.family.FamilyHomeActivity" />
+        <activity android:name=".ui.family.FamilyIncidentsActivity" android:exported="false" />
+        <activity android:name=".ui.family.FamilyScheduleActivity" />
+        <activity android:name=".ui.family.FamilyCaregiverActivity" />
+        <activity android:name=".ui.family.FamilyReportActivity" />
+
+        <activity android:name=".ui.common.NotificationsActivity" />
+        <activity
+            android:name=".ui.common.ChangePasswordActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.common.EditProfileActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity android:name=".ui.common.ProfileActivity" />
+    </application>
+
+</manifest>

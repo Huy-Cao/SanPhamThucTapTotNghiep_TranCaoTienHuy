@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingTop="@dimen/space_s"
+    android:paddingBottom="@dimen/space_s">
+
+    <ImageView
+        android:layout_width="@dimen/icon_m"
+        android:layout_height="@dimen/icon_m"
+        android:src="@drawable/ic_checklist"
+        app:tint="?attr/colorOnSurfaceVariant"
+        android:importantForAccessibility="no" />
+
+    <TextView
+        android:id="@+id/tv_plan_task_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/space_m"
+        style="@style/Text.Body"
+        tools:text="Hỗ trợ ăn uống" />
+
+    <TextView
+        android:id="@+id/tv_plan_task_mandatory"
+        style="@style/StatusPill"
+        android:backgroundTint="?attr/colorSecondaryContainer"
+        android:textColor="?attr/colorOnSecondaryContainer"
+        android:text="@string/checklist_mandatory"
+        app:drawableStartCompat="@drawable/ic_info"
+        app:drawableTint="?attr/colorOnSecondaryContainer" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_plan_task_delete"
+        style="@style/Widget.Material3.Button.IconButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:icon="@drawable/ic_delete"
+        app:iconTint="?attr/colorError"
+        android:contentDescription="@string/common_delete" />
+</LinearLayout>

@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fitsSystemWindows="true"
+        app:elevation="0dp">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            style="@style/TopBar"
+            app:title="@string/patient_detail_title"
+            app:menu="@menu/menu_edit_more" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"
+        android:clipToPadding="false"
+        android:paddingStart="@dimen/screen_padding"
+        android:paddingEnd="@dimen/screen_padding"
+        android:paddingBottom="@dimen/space_xxl">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:background="@drawable/bg_circle"
+                    android:backgroundTint="?attr/colorPrimaryContainer"
+                    android:padding="@dimen/space_l"
+                    android:src="@drawable/ic_person"
+                    app:tint="?attr/colorOnPrimaryContainer"
+                    android:contentDescription="@string/cd_avatar" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="@dimen/space_l"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tv_detail_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        style="@style/Text.ScreenTitle"
+                        tools:text="Nguyễn Văn Tâm" />
+
+                    <TextView
+                        android:id="@+id/tv_detail_status"
+                        style="@style/StatusPill"
+                        android:layout_marginTop="@dimen/space_s"
+                        android:backgroundTint="@color/status_completed_bg"
+                        android:textColor="@color/status_completed"
+                        android:text="@string/patient_status_active"
+                        app:drawableStartCompat="@drawable/ic_check_circle"
+                        app:drawableTint="@color/status_completed" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Card.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xl">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingStart="@dimen/space_l"
+                    android:paddingEnd="@dimen/space_l"
+                    android:paddingTop="@dimen/space_s"
+                    android:paddingBottom="@dimen/space_s">
+
+                    <include android:id="@+id/field_patient_phone" layout="@layout/part_field_row" />
+                    <View style="@style/Divider" />
+                    <include android:id="@+id/field_patient_address" layout="@layout/part_field_row" />
+                    <View style="@style/Divider" />
+                    <include android:id="@+id/field_patient_dob" layout="@layout/part_field_row" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <include layout="@layout/part_section_header" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/list_contacts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                tools:listitem="@layout/item_contact" />
+
+            <include layout="@layout/part_section_header" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_insights"
+                style="@style/Button.Outline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_m"
+                app:icon="@drawable/ic_trending"
+                android:text="@string/insights_action" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_medications"
+                style="@style/Button.Outline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_m"
+                app:icon="@drawable/ic_medical"
+                android:text="@string/medication_list_title" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_invoices"
+                style="@style/Button.Outline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_m"
+                app:icon="@drawable/ic_money"
+                android:text="@string/invoice_list_title" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_preferences"
+                style="@style/Button.Outline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_m"
+                app:icon="@drawable/ic_person"
+                android:text="@string/preference_title" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_assessment"
+                style="@style/Card.Clickable"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_l">
+
+                    <TextView
+                        android:id="@+id/tv_assessment_version"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        style="@style/Text.Caption"
+                        tools:text="Phiên bản 1 · đánh giá ngày 25/08/2026" />
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/chip_group_adl"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_s"
+                        app:chipSpacingVertical="@dimen/space_xs">
+
+                        <com.google.android.material.chip.Chip
+                            style="@style/Widget.Material3.Chip.Assist"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            tools:text="Vận động: cần hỗ trợ" />
+
+                        <com.google.android.material.chip.Chip
+                            style="@style/Widget.Material3.Chip.Assist"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            tools:text="Tắm rửa: cần hỗ trợ" />
+
+                        <com.google.android.material.chip.Chip
+                            style="@style/Widget.Material3.Chip.Assist"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            tools:text="Uống thuốc: cần nhắc nhở" />
+                    </com.google.android.material.chip.ChipGroup>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <include layout="@layout/part_section_header" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/list_history"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                tools:listitem="@layout/part_schedule_row" />
+
+            <View style="@style/Divider" android:layout_marginTop="@dimen/space_xl" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l"
+                android:layout_marginBottom="@dimen/space_s"
+                android:text="@string/patient_deactivate_hint"
+                style="@style/Text.Caption" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_deactivate"
+                style="@style/Button.Danger"
+                android:layout_width="match_parent"
+                app:icon="@drawable/ic_block"
+                android:text="@string/patient_deactivate" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:paddingStart="@dimen/screen_padding"
+    android:paddingEnd="@dimen/screen_padding"
+    android:paddingTop="@dimen/space_m"
+    android:paddingBottom="@dimen/space_m">
+
+    <FrameLayout
+        android:layout_width="@dimen/avatar_s"
+        android:layout_height="@dimen/avatar_s">
+
+        <ImageView
+            android:id="@+id/iv_notif_icon"
+            android:layout_width="@dimen/avatar_s"
+            android:layout_height="@dimen/avatar_s"
+            android:background="@drawable/bg_circle"
+            android:backgroundTint="?attr/colorPrimaryContainer"
+            android:padding="@dimen/space_s"
+            android:src="@drawable/ic_checklist"
+            app:tint="?attr/colorPrimary"
+            android:contentDescription="@string/notif_title" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/space_m"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_notif_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Text.Body"
+            android:fontFamily="sans-serif-medium"
+            tools:text="Bạn có ca chăm sóc mới" />
+
+        <TextView
+            android:id="@+id/tv_notif_message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            style="@style/Text.Caption"
+            tools:text="Ca lúc 02/09/2026 14:00 tại 47 Cách Mạng Tháng 8, Quận 3" />
+
+        <TextView
+            android:id="@+id/tv_notif_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xs"
+            style="@style/Text.Caption"
+            tools:text="2 giờ trước" />
+    </LinearLayout>
+
+    <View
+        android:id="@+id/dot_unread"
+        android:layout_width="10dp"
+        android:layout_height="10dp"
+        android:layout_gravity="center_vertical"
+        android:layout_marginStart="@dimen/space_s"
+        android:background="@drawable/bg_dot"
+        android:backgroundTint="?attr/colorPrimary" />
+</LinearLayout>

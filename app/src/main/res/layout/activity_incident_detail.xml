@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fitsSystemWindows="true"
+        app:elevation="0dp">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            style="@style/TopBar"
+            app:title="@string/incident_detail_title"
+            app:menu="@menu/menu_edit_more" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"
+        android:clipToPadding="false"
+        android:paddingStart="@dimen/screen_padding"
+        android:paddingEnd="@dimen/screen_padding"
+        android:paddingBottom="@dimen/sheet_bottom_padding">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+            android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/tv_inc_detail_type"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    style="@style/Text.ScreenTitle"
+                    tools:text="Té ngã" />
+
+                <TextView
+                    android:id="@+id/tv_inc_detail_severity"
+                    style="@style/StatusPill"
+                    android:backgroundTint="@color/severity_high_bg"
+                    android:textColor="@color/severity_high"
+                    app:drawableStartCompat="@drawable/ic_warning"
+                    app:drawableTint="@color/severity_high"
+                    android:text="@string/incident_severity_high" />
+            </LinearLayout>
+
+            <com.google.android.material.card.MaterialCardView
+            style="@style/Card.Outlined"
+            android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingStart="@dimen/space_l"
+                    android:paddingEnd="@dimen/space_l"
+                    android:paddingTop="@dimen/space_s"
+                    android:paddingBottom="@dimen/space_s">
+
+                    <include android:id="@+id/field_inc_patient" layout="@layout/part_field_row" />
+                    <View style="@style/Divider" />
+                    <include android:id="@+id/field_inc_reporter" layout="@layout/part_field_row" />
+                    <View style="@style/Divider" />
+                    <include android:id="@+id/field_inc_time" layout="@layout/part_field_row" />
+                    <View style="@style/Divider" />
+                    <include android:id="@+id/field_inc_assignee" layout="@layout/part_field_row" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+            android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                android:layout_marginBottom="@dimen/space_m"
+            android:text="@string/incident_desc"
+            style="@style/Text.SectionTitle" />
+
+            <TextView
+            android:id="@+id/tv_inc_detail_desc"
+            android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+            style="@style/Text.Body"
+                tools:text="Người bệnh trượt chân trong nhà tắm lúc 09:30. Đã đỡ dậy, kiểm tra tay chân không thấy sưng hay bầm. Đã báo người nhà qua điện thoại." />
+
+            <HorizontalScrollView
+            android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/container_inc_photos"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="96dp"
+                        android:layout_height="96dp"
+                        android:layout_marginEnd="@dimen/space_s"
+                        android:background="@drawable/bg_field"
+                        android:padding="@dimen/space_xl"
+                        android:src="@drawable/ic_camera"
+                        app:tint="?attr/colorOutline"
+                        android:contentDescription="@string/incident_photo" />
+
+                    <ImageView
+                        android:layout_width="96dp"
+                        android:layout_height="96dp"
+                        android:background="@drawable/bg_field"
+                        android:padding="@dimen/space_xl"
+                        android:src="@drawable/ic_camera"
+                        app:tint="?attr/colorOutline"
+                        android:contentDescription="@string/incident_photo" />
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <TextView
+            android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xl"
+                android:layout_marginBottom="@dimen/space_m"
+            android:text="@string/incident_progress"
+            style="@style/Text.SectionTitle" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/list_inc_timeline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                tools:listitem="@layout/part_timeline_step" />
+
+            <TextView
+            android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xl"
+                android:layout_marginBottom="@dimen/space_m"
+            android:text="@string/incident_resolution"
+            style="@style/Text.SectionTitle" />
+
+            <TextView
+            android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                android:layout_marginBottom="@dimen/space_m"
+            android:text="@string/incident_resolution_required"
+            style="@style/Text.Caption" />
+
+            <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/til_inc_resolution"
+            style="@style/Input.Outlined"
+                android:layout_marginBottom="@dimen/space_m"
+                android:hint="@string/incident_resolution_hint">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_inc_resolution"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textMultiLine"
+                    android:minLines="4"
+                    android:gravity="top|start"
+                    android:maxLength="1000" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="?attr/colorSurface"
+        android:elevation="8dp"
+        android:orientation="horizontal"
+        android:baselineAligned="false"
+        android:padding="@dimen/screen_padding">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_inc_take"
+            style="@style/Button.Outline"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:text="@string/incident_take" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_inc_resolve"
+            style="@style/Button.Primary"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_marginStart="@dimen/space_m"
+            app:icon="@drawable/ic_check"
+            android:text="@string/incident_resolve" />
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

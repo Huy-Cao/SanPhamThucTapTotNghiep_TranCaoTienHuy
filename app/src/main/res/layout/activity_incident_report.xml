@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fitsSystemWindows="true"
+        app:elevation="0dp">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            style="@style/TopBar"
+            app:title="@string/incident_title" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"
+        android:clipToPadding="false"
+        android:paddingStart="@dimen/screen_padding"
+        android:paddingEnd="@dimen/screen_padding"
+        android:paddingBottom="120dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_m"
+                android:text="@string/incident_type"
+                style="@style/Text.SectionTitle" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chip_group_type"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:singleSelection="true"
+                app:selectionRequired="true"
+                app:chipSpacingVertical="@dimen/space_xs">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chip_type_fall"
+                    style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/incident_type_fall" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chip_type_fever"
+                    style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/incident_type_fever" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chip_type_dizziness"
+                    style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/incident_type_dizziness" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chip_type_medication"
+                    style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/incident_type_medication" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chip_type_other"
+                    style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/incident_type_other" />
+            </com.google.android.material.chip.ChipGroup>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xl"
+                android:layout_marginBottom="@dimen/space_m"
+                android:text="@string/incident_severity"
+                style="@style/Text.SectionTitle" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:baselineAligned="false">
+
+                <TextView
+                    android:id="@+id/tv_severity_low"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="52dp"
+                    android:paddingTop="@dimen/space_s"
+                    android:paddingBottom="@dimen/space_s"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:background="@drawable/bg_pill"
+                    android:backgroundTint="@color/severity_low_bg"
+                    android:textColor="@color/severity_low"
+                    android:fontFamily="sans-serif-medium"
+                    android:textAppearance="@style/TextAppearance.Material3.LabelLarge"
+                    android:text="@string/incident_severity_low" />
+
+                <TextView
+                    android:id="@+id/tv_severity_medium"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="52dp"
+                    android:paddingTop="@dimen/space_s"
+                    android:paddingBottom="@dimen/space_s"
+                    android:layout_weight="1"
+                    android:layout_marginStart="@dimen/space_s"
+                    android:gravity="center"
+                    android:background="@drawable/bg_pill"
+                    android:backgroundTint="@color/severity_medium_bg"
+                    android:textColor="@color/severity_medium"
+                    android:fontFamily="sans-serif-medium"
+                    android:textAppearance="@style/TextAppearance.Material3.LabelLarge"
+                    android:text="@string/incident_severity_medium" />
+
+                <TextView
+                    android:id="@+id/tv_severity_high"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="52dp"
+                    android:paddingTop="@dimen/space_s"
+                    android:paddingBottom="@dimen/space_s"
+                    android:layout_weight="1"
+                    android:layout_marginStart="@dimen/space_s"
+                    android:gravity="center"
+                    android:background="@drawable/bg_pill"
+                    android:backgroundTint="@color/severity_high_bg"
+                    android:textColor="@color/severity_high"
+                    android:fontFamily="sans-serif-medium"
+                    android:textAppearance="@style/TextAppearance.Material3.LabelLarge"
+                    android:text="@string/incident_severity_high" />
+
+                <TextView
+                    android:id="@+id/tv_severity_critical"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="52dp"
+                    android:paddingTop="@dimen/space_s"
+                    android:paddingBottom="@dimen/space_s"
+                    android:layout_weight="1"
+                    android:layout_marginStart="@dimen/space_s"
+                    android:gravity="center"
+                    android:background="@drawable/bg_pill"
+                    android:backgroundTint="@color/severity_critical_bg"
+                    android:textColor="@color/severity_critical"
+                    android:fontFamily="sans-serif-medium"
+                    android:textAppearance="@style/TextAppearance.Material3.LabelLarge"
+                    android:text="@string/incident_severity_critical" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="@dimen/icon_s"
+                    android:layout_height="@dimen/icon_s"
+                    android:src="@drawable/ic_warning"
+                    app:tint="?attr/colorOnSurfaceVariant"
+                    android:contentDescription="@string/incident_severity" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="@dimen/space_s"
+                    android:text="@string/incident_urgent_hint"
+                    style="@style/Text.Caption" />
+            </LinearLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/til_incident_time"
+                style="@style/Input.Outlined"
+                android:layout_marginTop="@dimen/space_xl"
+                android:hint="@string/incident_time"
+                app:startIconDrawable="@drawable/ic_clock"
+                app:endIconMode="custom"
+                app:endIconDrawable="@drawable/ic_calendar">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_incident_time"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:focusable="true"
+                    android:focusableInTouchMode="false"
+                    android:clickable="true"
+                    android:cursorVisible="false"
+                    android:inputType="none"
+                    tools:text="01/09/2026 09:30" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l"
+                android:layout_marginBottom="@dimen/space_m"
+                android:text="@string/incident_desc"
+                style="@style/Text.SectionTitle" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/til_incident_desc"
+                style="@style/Input.Outlined"
+                android:hint="@string/incident_desc_hint"
+                app:counterEnabled="true"
+                app:counterMaxLength="1000">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_incident_desc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="top|start"
+                    android:inputType="textMultiLine"
+                    android:maxLength="1000"
+                    android:minLines="5" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="?attr/colorSurface"
+        android:elevation="8dp"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_submit_incident"
+            style="@style/Button.Danger"
+            android:layout_width="match_parent"
+            app:icon="@drawable/ic_warning"
+            android:text="@string/incident_submit" />
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

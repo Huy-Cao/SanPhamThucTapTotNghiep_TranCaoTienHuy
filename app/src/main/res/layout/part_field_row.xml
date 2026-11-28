@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/space_s"
+    android:paddingBottom="@dimen/space_s">
+
+    <TextView
+        android:id="@+id/tv_field_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Text.Caption"
+        tools:text="Địa chỉ" />
+
+    <TextView
+        android:id="@+id/tv_field_value"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        style="@style/Text.Body"
+        tools:text="25 Điện Biên Phủ, Quận Bình Thạnh" />
+</LinearLayout>

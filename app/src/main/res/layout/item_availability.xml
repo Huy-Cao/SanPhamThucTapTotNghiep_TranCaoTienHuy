@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingTop="@dimen/space_m"
+    android:paddingBottom="@dimen/space_m">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_avail_day"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Text.ItemTitle"
+            tools:text="Thứ Hai" />
+
+        <TextView
+            android:id="@+id/tv_avail_range"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Text.Body"
+            tools:text="07:30 đến 11:45" />
+
+        <TextView
+            android:id="@+id/tv_avail_effective"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Text.Caption"
+            tools:text="Áp dụng từ 01/09/2026" />
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_avail_close"
+        style="@style/Button.Text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/availability_close_action" />
+</LinearLayout>

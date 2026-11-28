@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingTop="@dimen/space_m"
+    android:paddingBottom="@dimen/space_m">
+
+    <ImageView
+        android:id="@+id/iv_audit_icon"
+        android:layout_width="@dimen/avatar_xs"
+        android:layout_height="@dimen/avatar_xs"
+        android:background="@drawable/bg_circle"
+        android:backgroundTint="?attr/colorSurfaceContainerHigh"
+        android:padding="6dp"
+        android:src="@drawable/ic_edit"
+        app:tint="?attr/colorOnSurfaceVariant"
+        android:importantForAccessibility="no" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/space_m"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_audit_action"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Text.Body"
+            tools:text="Nguyễn Thị Diệu đã phân công caregiver cho ca #123" />
+
+        <TextView
+            android:id="@+id/tv_audit_meta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            style="@style/Text.Mono"
+            tools:text="ASSIGN · SHIFT · 27/08/2026 14:20" />
+    </LinearLayout>
+</LinearLayout>

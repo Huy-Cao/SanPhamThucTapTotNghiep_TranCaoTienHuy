@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/space_m"
+    android:paddingBottom="@dimen/space_m">
+
+    <TextView
+        android:id="@+id/tv_med_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Text.ItemTitle"
+        tools:text="Amlodipine · 5mg · uống" />
+
+    <TextView
+        android:id="@+id/tv_med_freq"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Text.Body"
+        tools:text="Hằng ngày · Mỗi sáng một viên" />
+
+    <TextView
+        android:id="@+id/tv_med_meta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Text.Caption"
+        tools:text="Từ 01/03/2025 · BS Trần Văn B" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_med_stop"
+        style="@style/Button.Text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/medication_stop_action" />
+</LinearLayout>

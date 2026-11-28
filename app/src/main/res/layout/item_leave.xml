@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:paddingTop="@dimen/space_m"
+    android:paddingBottom="@dimen/space_m">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tv_leave_range"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            style="@style/Text.ItemTitle"
+            tools:text="20/09/2026 đến 22/09/2026" />
+
+        <TextView
+            android:id="@+id/tv_leave_status"
+            style="@style/StatusPill"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="Chờ duyệt" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_leave_who"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Text.Body"
+        tools:text="Lê Văn An · Nghỉ phép năm · 3 ngày" />
+
+    <TextView
+        android:id="@+id/tv_leave_reason"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxLines="2"
+        android:ellipsize="end"
+        style="@style/Text.Caption"
+        tools:text="Về quê giỗ tổ" />
+
+    <TextView
+        android:id="@+id/tv_leave_decision"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        style="@style/Text.Caption"
+        tools:text="Đã duyệt bởi Nguyễn Thị Điều Phối"
+        tools:visibility="visible" />
+</LinearLayout>

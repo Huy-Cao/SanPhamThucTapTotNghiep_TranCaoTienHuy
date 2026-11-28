@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/space_m"
+    android:paddingBottom="@dimen/space_m">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tv_pref_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            style="@style/Text.ItemTitle"
+            tools:text="Lê Văn An" />
+
+        <TextView
+            android:id="@+id/tv_pref_kind"
+            style="@style/StatusPill"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="Ưu tiên người này" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_pref_reason"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Text.Body"
+        tools:text="Người bệnh quen mặt và hợp tác tốt" />
+
+    <TextView
+        android:id="@+id/tv_pref_by"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Text.Caption"
+        tools:text="Đặt bởi Nguyễn Thị Điều Phối · 20/09/2026" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_pref_revoke"
+        style="@style/Button.Text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/preference_revoke_action" />
+</LinearLayout>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:minHeight="@dimen/touch_target"
+    android:paddingTop="@dimen/space_m"
+    android:paddingBottom="@dimen/space_m">
+
+    <ImageView
+        android:id="@+id/iv_patient_avatar"
+        android:layout_width="@dimen/avatar_s"
+        android:layout_height="@dimen/avatar_s"
+        android:background="@drawable/bg_circle"
+        android:backgroundTint="?attr/colorPrimaryContainer"
+        android:padding="@dimen/space_s"
+        android:src="@drawable/ic_person"
+        app:tint="?attr/colorOnPrimaryContainer"
+        android:contentDescription="@string/cd_avatar" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/space_m"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_patient_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:ellipsize="end"
+            style="@style/Text.ItemTitle"
+            tools:text="Nguyễn Văn Tâm" />
+
+        <TextView
+            android:id="@+id/tv_patient_meta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:ellipsize="end"
+            style="@style/Text.Caption"
+            tools:text="BN000001 · Nam · 81 tuổi" />
+
+        <TextView
+            android:id="@+id/tv_patient_next"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            style="@style/Text.Caption"
+            android:textColor="?attr/colorPrimary"
+            tools:text="Ca kế tiếp: hôm nay 14:00 · Trần Thị Bình" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_patient_status"
+        style="@style/StatusPill"
+        android:layout_marginStart="@dimen/space_s"
+        android:backgroundTint="@color/status_completed_bg"
+        android:textColor="@color/status_completed"
+        android:text="@string/patient_status_active"
+        app:drawableStartCompat="@drawable/ic_check_circle"
+        app:drawableTint="@color/status_completed" />
+</LinearLayout>

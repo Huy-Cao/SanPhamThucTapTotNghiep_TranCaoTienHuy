@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Card.Clickable"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_l">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tv_req_patient"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                style="@style/Text.ItemTitle"
+                tools:text="Nguyễn Văn Tâm" />
+
+            <TextView
+                android:id="@+id/tv_req_status"
+                style="@style/StatusPill"
+                android:backgroundTint="@color/status_created_bg"
+                android:textColor="@color/status_created"
+                app:drawableStartCompat="@drawable/ic_clock"
+                app:drawableTint="@color/status_created"
+                tools:text="Chờ duyệt" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_req_service"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_s"
+            style="@style/Text.Caption"
+            tools:text="Chăm sóc người cao tuổi · 4 giờ mỗi ngày" />
+
+        <View style="@style/Divider" android:layout_marginTop="@dimen/space_m" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_m"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="@dimen/icon_s"
+                android:layout_height="@dimen/icon_s"
+                android:src="@drawable/ic_calendar"
+                app:tint="?attr/colorOnSurfaceVariant"
+                android:importantForAccessibility="no" />
+
+            <TextView
+                android:id="@+id/tv_req_period"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="@dimen/space_xs"
+                style="@style/Text.Caption"
+                tools:text="01/09 – 30/09/2026" />
+
+            <TextView
+                android:id="@+id/tv_req_amount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/Text.Caption"
+                android:textColor="?attr/colorOnSurface"
+                tools:text="12.000.000 đ" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

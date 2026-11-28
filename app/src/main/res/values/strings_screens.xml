@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="nav_dashboard">Tổng quan</string>
+    <string name="nav_patients">Người bệnh</string>
+    <string name="nav_caregivers">Nhân sự</string>
+
+    <string name="family_incidents_title">Sự cố của người thân</string>
+    <string name="family_incidents_empty">Chưa có sự cố nào được ghi nhận</string>
+    <string name="family_incidents_readonly_msg">Bạn xem được diễn biến và tiến độ xử lý. Việc báo sự cố và xử lý do người chăm sóc và điều phối viên thực hiện.</string>
+    <string name="nav_incidents">Sự cố</string>
+
+    <string name="dash_title">Điều phối</string>
+    <string name="dash_need_action">Cần xử lý</string>
+    <string name="dash_unassigned">Ca chưa phân công</string>
+    <string name="dash_pending_request">Yêu cầu chờ duyệt</string>
+    <string name="dash_open_incident">Sự cố đang mở</string>
+    <string name="dash_rejected_shift">Ca bị từ chối</string>
+    <string name="dash_expiring_cert">Chứng chỉ sắp hết hạn</string>
+    <string name="dash_today">Lịch hôm nay</string>
+    <string name="dash_available_now">Điều dưỡng viên đang rảnh</string>
+    <string name="dash_view_all">Xem tất cả</string>
+    <string name="dash_critical_title">Có sự cố nguy kịch chưa xử lý</string>
+
+    <string name="patient_list_title">Người bệnh</string>
+
+    <string name="patient_search_hint">Tìm theo tên người bệnh</string>
+    <string name="patient_add">Thêm người bệnh</string>
+    <string name="patient_edit">Sửa hồ sơ</string>
+    <string name="patient_new_title">Người bệnh mới</string>
+    <string name="patient_section_basic">Thông tin cơ bản</string>
+    <string name="patient_section_address">Nơi ở</string>
+    <string name="patient_section_contact">Người liên hệ</string>
+    <string name="patient_section_assessment">Đánh giá nhu cầu</string>
+    <string name="patient_section_history">Lịch sử chăm sóc</string>
+    <string name="patient_full_name">Họ và tên</string>
+    <string name="patient_code">Mã hồ sơ</string>
+    <string name="patient_dob">Ngày sinh</string>
+    <string name="patient_gender">Giới tính</string>
+    <string name="patient_gender_male">Nam</string>
+    <string name="patient_gender_female">Nữ</string>
+    <string name="patient_gender_other">Khác</string>
+    <string name="patient_phone">Số điện thoại</string>
+    <string name="patient_address">Địa chỉ</string>
+    <string name="patient_district">Quận, huyện</string>
+    <string name="patient_province">Tỉnh, thành phố</string>
+    <string name="patient_note">Ghi chú</string>
+    <string name="patient_deactivate">Ngừng sử dụng hồ sơ</string>
+    <string name="patient_deactivate_hint">Hồ sơ đã có lịch sử chăm sóc nên không xoá được. Chuyển sang ngừng sử dụng để giữ nguyên dữ liệu cũ.</string>
+    <string name="patient_status_active">Đang chăm sóc</string>
+    <string name="patient_status_inactive">Ngừng sử dụng</string>
+    <string name="patient_no_assessment">Chưa có đánh giá nhu cầu</string>
+    <string name="patient_create_assessment">Tạo đánh giá</string>
+
+    <string name="contact_title">Người liên hệ</string>
+    <string name="contact_add">Thêm người liên hệ</string>
+    <string name="contact_name">Họ và tên</string>
+    <string name="contact_relationship">Quan hệ với người bệnh</string>
+    <string name="contact_rel_son">Con trai</string>
+    <string name="contact_rel_daughter">Con gái</string>
+    <string name="contact_rel_spouse">Vợ hoặc chồng</string>
+    <string name="contact_rel_guardian">Người giám hộ</string>
+    <string name="contact_rel_other">Khác</string>
+    <string name="contact_phone">Số điện thoại</string>
+    <string name="contact_email">Email</string>
+    <string name="contact_is_primary">Là người liên hệ chính</string>
+    <string name="contact_primary_hint">Mỗi người bệnh chỉ có một người liên hệ chính. Chọn người này sẽ bỏ đánh dấu ở người trước đó.</string>
+    <string name="contact_can_view">Cho phép xem tình hình chăm sóc trên ứng dụng</string>
+    <string name="contact_primary_badge">Liên hệ chính</string>
+
+    <string name="assess_title">Đánh giá nhu cầu chăm sóc</string>
+    <string name="assess_version">Phiên bản</string>
+    <string name="assess_new_version_hint">Lưu đánh giá mới sẽ tạo phiên bản kế tiếp. Bản cũ vẫn được giữ lại để đối chiếu.</string>
+    <string name="assess_level_independent">Tự làm được</string>
+    <string name="assess_level_supervision">Cần nhắc nhở</string>
+    <string name="assess_level_assistance">Cần hỗ trợ</string>
+    <string name="assess_level_dependent">Phụ thuộc hoàn toàn</string>
+    <string name="assess_summary">Nhận xét chung</string>
+    <string name="assess_summary_hint">Tóm tắt tình trạng và nhu cầu nổi bật của người bệnh</string>
+
+    <string name="request_list_title">Yêu cầu dịch vụ</string>
+    <string name="request_add">Tạo yêu cầu</string>
+    <string name="request_empty">Chưa có yêu cầu dịch vụ nào ở trạng thái này</string>
+    <string name="request_status_pending">Chờ xử lý</string>
+    <string name="request_status_approved">Đã duyệt</string>
+    <string name="request_status_rejected">Đã từ chối</string>
+    <string name="request_new">Tạo yêu cầu</string>
+    <string name="request_detail_title">Chi tiết yêu cầu</string>
+    <string name="request_patient">Người bệnh</string>
+    <string name="request_period">Thời gian</string>
+    <string name="incident_patient">Người bệnh</string>
+    <string name="incident_assignee">Người xử lý</string>
+    <string name="request_service">Loại dịch vụ</string>
+    <string name="request_start">Ngày bắt đầu</string>
+    <string name="request_end">Ngày kết thúc</string>
+    <string name="request_hours">Số giờ mỗi ngày</string>
+    <string name="request_rate">Đơn giá theo giờ</string>
+    <string name="request_rate_hint">Đơn giá được chốt tại thời điểm này. Bảng giá thay đổi về sau không ảnh hưởng yêu cầu đã duyệt.</string>
+    <string name="request_note">Ghi chú</string>
+    <string name="request_estimate">Ước tính chi phí</string>
+    <string name="request_timeline">Diễn tiến xử lý</string>
+    <string name="request_approve">Duyệt yêu cầu</string>
+    <string name="request_reject">Từ chối</string>
+    <string name="request_reject_reason">Lý do từ chối</string>
+    <string name="request_create_plan">Lập kế hoạch chăm sóc</string>
+    <string name="request_required_skills">Kỹ năng dịch vụ này đòi hỏi</string>
+
+    <string name="plan_title">Kế hoạch chăm sóc</string>
+    <string name="plan_goal">Mục tiêu chăm sóc</string>
+    <string name="plan_goal_hint">Ví dụ: duy trì vận động, hỗ trợ sinh hoạt hằng ngày</string>
+    <string name="plan_effective">Thời gian hiệu lực</string>
+    <string name="plan_tasks">Danh sách công việc mỗi ca</string>
+    <string name="plan_task_add">Thêm công việc</string>
+    <string name="plan_task_name">Tên công việc</string>
+    <string name="plan_task_mandatory">Bắt buộc phải làm</string>
+    <string name="plan_task_mandatory_hint">Công việc bắt buộc chưa xong thì điều dưỡng viên không kết thúc ca được.</string>
+    <string name="plan_generate_shifts">Sinh ca theo kế hoạch</string>
+
+    <string name="shift_form_title">Tạo ca chăm sóc</string>
+    <string name="shift_form_single">Một ca</string>
+    <string name="shift_form_repeat">Lặp lại</string>
+    <string name="shift_date">Ngày</string>
+    <string name="shift_start">Giờ bắt đầu</string>
+    <string name="shift_end">Giờ kết thúc</string>
+    <string name="shift_repeat_days">Lặp vào các ngày</string>
+    <string name="shift_repeat_until">Lặp đến ngày</string>
+    <string name="shift_preview_count">Sẽ tạo 22 ca từ 01/09 đến 30/09</string>
+    <string name="shift_duration_error">Giờ kết thúc phải sau giờ bắt đầu</string>
+    <string name="shift_note_hint">Dặn dò cho điều dưỡng viên nhận ca</string>
+
+    <string name="schedule_title">Lịch chăm sóc</string>
+    <string name="schedule_day">Ngày</string>
+    <string name="schedule_week">Tuần</string>
+    <string name="schedule_filter_all">Tất cả</string>
+    <string name="schedule_filter_unassigned">Chưa phân công</string>
+    <string name="schedule_unassigned_slot">Chưa có người nhận</string>
+
+    <string name="schedule_actions">Thao tác</string>
+    <string name="shift_action_reschedule">Đổi lịch ca</string>
+    <string name="shift_action_unassign">Gỡ người khỏi ca</string>
+    <string name="shift_action_cancel">Huỷ ca</string>
+    <string name="shift_no_action">Ca ở trạng thái này không còn sửa được gì</string>
+    <string name="shift_reason_hint">Lý do</string>
+    <string name="shift_reason_required">Phải ghi lý do, vì việc này được lưu vào nhật ký</string>
+    <string name="shift_unassign_title">Gỡ người khỏi ca</string>
+    <string name="shift_cancel_title">Huỷ ca</string>
+    <string name="shift_unassigned_done">Đã gỡ người khỏi ca</string>
+    <string name="shift_cancelled_done">Đã huỷ ca</string>
+    <string name="shift_rescheduled_done">Đã đổi lịch ca</string>
+    <string name="shift_pick_start">Chọn giờ bắt đầu</string>
+    <string name="shift_pick_end">Chọn giờ kết thúc</string>
+    <string name="schedule_assign_now">Phân công</string>
+
+    <string name="assign_title">Phân công điều dưỡng viên</string>
+    <string name="assign_shift_info">Ca cần phân công</string>
+    <string name="assign_suitable">Phù hợp</string>
+    <string name="assign_not_suitable">Không phân công được</string>
+    <string name="assign_reason_ok_skill">Đủ kỹ năng yêu cầu</string>
+    <string name="assign_reason_free">Không trùng ca nào</string>
+    <string name="assign_reason_conflict">Trùng ca khác</string>
+    <string name="assign_reason_missing_skill">Thiếu kỹ năng bắt buộc</string>
+    <string name="assign_reason_on_leave">Đang nghỉ phép</string>
+    <string name="assign_rate_snapshot">Đơn giá chốt cho ca này</string>
+    <string name="assign_confirm">Phân công người này</string>
+    <string name="assign_replace_title">Ca này đã có người</string>
+
+    <string name="assign_replace_msg">%1$s đang phụ trách. Phân công người mới sẽ chuyển bản ghi cũ sang trạng thái đã thay thế, lịch sử vẫn được giữ.</string>
+
+    <string name="incident_list_title">Sự cố</string>
+    <string name="incident_detail_title">Chi tiết sự cố</string>
+    <string name="incident_filter_open">Đang mở</string>
+    <string name="incident_filter_all">Tất cả</string>
+    <string name="incident_reporter">Người báo</string>
+    <string name="incident_progress">Diễn tiến xử lý</string>
+    <string name="incident_take">Nhận xử lý</string>
+    <string name="incident_resolve">Đánh dấu đã xử lý</string>
+    <string name="incident_close">Đóng sự cố</string>
+    <string name="incident_resolution">Kết quả xử lý</string>
+    <string name="incident_resolution_hint">Đã làm gì để xử lý sự cố này?</string>
+    <string name="incident_resolution_required">Chuyển sang đã xử lý thì bắt buộc điền kết quả.</string>
+    <string name="incident_add_update">Thêm diễn tiến</string>
+
+    <string name="cg_list_title">Nhân sự chăm sóc</string>
+    <string name="cg_add">Thêm điều dưỡng viên</string>
+    <string name="cg_form_title">Hồ sơ điều dưỡng viên</string>
+    <string name="cg_link_account">Tài khoản gắn với hồ sơ</string>
+    <string name="cg_code">Mã nhân sự</string>
+    <string name="cg_hire_date">Ngày vào làm</string>
+    <string name="cg_experience">Số năm kinh nghiệm</string>
+    <string name="cg_rate">Đơn giá theo giờ</string>
+    <string name="cg_rate_hint">Chỉ áp dụng cho ca phân công từ nay về sau.</string>
+    <string name="cg_bio">Giới thiệu</string>
+    <string name="cg_skills_title">Kỹ năng</string>
+    <string name="cg_skills_hint">Kỹ năng quyết định điều dưỡng viên được phân công dịch vụ nào.</string>
+    <string name="cg_proficiency">Mức thành thạo</string>
+    <string name="cg_prof_basic">Cơ bản</string>
+    <string name="cg_prof_intermediate">Khá</string>
+    <string name="cg_prof_advanced">Thành thạo</string>
+    <string name="cert_title">Chứng chỉ</string>
+    <string name="cert_add">Thêm chứng chỉ</string>
+    <string name="cert_name">Tên chứng chỉ</string>
+    <string name="cert_issuer">Nơi cấp</string>
+    <string name="cert_issue_date">Ngày cấp</string>
+    <string name="cert_expiry_date">Ngày hết hạn</string>
+    <string name="cert_no_expiry">Không có thời hạn</string>
+    <string name="cert_expired">Đã hết hạn</string>
+
+    <string name="service_list_title">Loại dịch vụ</string>
+    <string name="service_add">Thêm dịch vụ</string>
+    <string name="service_name">Tên dịch vụ</string>
+    <string name="service_code">Mã dịch vụ</string>
+    <string name="service_desc">Mô tả</string>
+    <string name="service_default_rate">Đơn giá mặc định</string>
+    <string name="service_required_skills">Kỹ năng bắt buộc</string>
+    <string name="service_active">Đang cung cấp</string>
+
+    <string name="user_list_title">Tài khoản</string>
+    <string name="user_add">Tạo tài khoản</string>
+    <string name="user_form_title">Thông tin tài khoản</string>
+    <string name="user_username">Tên đăng nhập</string>
+    <string name="user_email">Email</string>
+    <string name="user_password">Mật khẩu</string>
+    <string name="user_password_hint">Mật khẩu được băm bằng BCrypt trước khi lưu, hệ thống không giữ bản gốc.</string>
+    <string name="user_roles_title">Vai trò</string>
+    <string name="user_roles_hint">Một tài khoản có thể mang nhiều vai trò.</string>
+    <string name="user_status">Trạng thái tài khoản</string>
+    <string name="user_status_active">Đang hoạt động</string>
+    <string name="user_status_locked">Đã khoá</string>
+    <string name="user_status_inactive">Ngừng hoạt động</string>
+    <string name="user_lock">Khoá tài khoản</string>
+    <string name="user_unlock">Mở khoá</string>
+    <string name="role_admin">Quản trị hệ thống</string>
+    <string name="role_coordinator">Điều phối viên</string>
+    <string name="role_caregiver">Điều dưỡng viên</string>
+    <string name="role_family">Người nhà</string>
+
+    <string name="audit_title">Nhật ký thao tác</string>
+    <string name="audit_filter_action">Loại thao tác</string>
+    <string name="audit_filter_user">Người thực hiện</string>
+    <string name="audit_readonly">Nhật ký chỉ đọc, không sửa và không xoá được.</string>
+
+    <string name="pwd_title">Đổi mật khẩu</string>
+    <string name="pwd_current">Mật khẩu hiện tại</string>
+    <string name="pwd_new">Mật khẩu mới</string>
+    <string name="pwd_confirm">Nhập lại mật khẩu mới</string>
+    <string name="pwd_rule">Ít nhất 8 ký tự, nên có cả chữ và số.</string>
+
+    <string name="family_title">Người thân của tôi</string>
+    <string name="family_next_shift">Ca chăm sóc kế tiếp</string>
+    <string name="family_recent_report">Báo cáo gần nhất</string>
+    <string name="family_caregiver_title">Người đang chăm sóc</string>
+    <string name="family_schedule_title">Lịch chăm sóc</string>
+    <string name="family_report_title">Báo cáo sau ca</string>
+    <string name="family_report_tasks">Công việc đã làm</string>
+    <string name="family_report_condition">Tình trạng ghi nhận</string>
+    <string name="family_report_vitals">Chỉ số đo được</string>
+    <string name="family_report_note">Lời nhắn của người chăm sóc</string>
+    <string name="family_no_report">Ca chưa kết thúc nên chưa có báo cáo.</string>
+
+    <string name="family_no_upcoming">Chưa có ca chăm sóc nào được lên lịch.</string>
+    <string name="family_no_upcoming_hint">Điều phối viên sẽ xếp ca và bạn sẽ thấy ở đây.</string>
+    <string name="family_no_recent_report">Chưa có ca nào kết thúc nên chưa có báo cáo.</string>
+    <string name="family_caregiver_pending">Chưa phân công người chăm sóc</string>
+    <string name="family_service_hours">%1$s · %2$s</string>
+    <string name="family_contact_coordinator">Liên hệ điều phối viên</string>
+    <string name="family_view_only">Bạn đang xem ở chế độ chỉ đọc.</string>
+
+    <string name="common_search">Tìm kiếm</string>
+    <string name="common_filter">Lọc</string>
+    <string name="common_add">Thêm</string>
+    <string name="common_edit">Sửa</string>
+    <string name="common_delete">Xoá</string>
+    <string name="common_all">Tất cả</string>
+    <string name="common_dash">—</string>
+    <string name="shift_contact_none">Người bệnh chưa khai người liên hệ</string>
+    <string name="assign_pick_hint">Chọn một người trong danh sách để phân công</string>
+    <string name="common_today">Hôm nay</string>
+    <string name="common_none">Chưa có</string>
+    <string name="common_vnd_per_hour">đồng mỗi giờ</string>
+    <string name="dash_today_empty">Hôm nay không có ca nào</string>
+    <string name="family_shifts_empty">Chưa có ca chăm sóc nào được xếp</string>
+    <string name="service_empty">Chưa có loại dịch vụ nào trong danh mục</string>
+    <string name="candidate_empty">Không có điều dưỡng viên nào đang hoạt động để xét</string>
+
+    <string name="assign_group_count">Phân công được %1$d trên %2$d người</string>
+    <string name="assign_search_empty">Không có ai khớp với từ đã nhập</string>
+    <string name="assign_search_hint">Tìm theo tên điều dưỡng viên</string>
+    <string name="family_caregiver_shifts_empty">Chưa có ca nào của người chăm sóc này</string>
+    <string name="patient_detail_title">Hồ sơ người bệnh</string>
+</resources>

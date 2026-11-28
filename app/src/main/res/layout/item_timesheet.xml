@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:paddingTop="@dimen/space_m"
+    android:paddingBottom="@dimen/space_m">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tv_ts_period"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            style="@style/Text.ItemTitle"
+            tools:text="03/03/2025 đến 09/03/2025" />
+
+        <TextView
+            android:id="@+id/tv_ts_status"
+            style="@style/StatusPill"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="Đang nhập" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_ts_who"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Text.Body"
+        tools:text="Lê Văn An" />
+
+    <TextView
+        android:id="@+id/tv_ts_hours"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Text.Caption"
+        tools:text="40,0 giờ thường · 8,0 giờ vượt" />
+
+    <TextView
+        android:id="@+id/tv_ts_amount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Text.ItemTitle"
+        tools:text="5.200.000 đ" />
+
+    <TextView
+        android:id="@+id/tv_ts_warning"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        style="@style/Text.Caption"
+        android:textColor="@color/severity_high"
+        tools:text="2 dòng cần xem lại"
+        tools:visibility="visible" />
+</LinearLayout>

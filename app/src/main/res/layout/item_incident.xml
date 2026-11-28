@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:paddingTop="@dimen/space_m"
+    android:paddingBottom="@dimen/space_m">
+
+    <View
+        android:id="@+id/bar_severity"
+        android:layout_width="4dp"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_pill"
+        android:backgroundTint="@color/severity_high" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/space_m"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tv_inc_type"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                style="@style/Text.ItemTitle"
+                tools:text="Té ngã" />
+
+            <TextView
+                android:id="@+id/tv_inc_severity"
+                style="@style/StatusPill"
+                android:backgroundTint="@color/severity_high_bg"
+                android:textColor="@color/severity_high"
+                app:drawableStartCompat="@drawable/ic_warning"
+                app:drawableTint="@color/severity_high"
+                android:text="@string/incident_severity_high" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_inc_patient"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Text.Caption"
+            tools:text="Nguyễn Văn Tâm · báo bởi Lê Văn An" />
+
+        <TextView
+            android:id="@+id/tv_inc_desc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xs"
+            android:maxLines="2"
+            android:ellipsize="end"
+            style="@style/Text.Body"
+            tools:text="Người bệnh trượt chân trong nhà tắm, đã đỡ dậy và kiểm tra, không thấy chấn thương ngoài." />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_s"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tv_inc_status"
+                style="@style/StatusPill"
+                android:backgroundTint="@color/status_created_bg"
+                android:textColor="@color/status_created"
+                app:drawableStartCompat="@drawable/ic_clock"
+                app:drawableTint="@color/status_created"
+                tools:text="Đang mở" />
+
+            <TextView
+                android:id="@+id/tv_inc_time"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="@dimen/space_s"
+                android:gravity="end"
+                style="@style/Text.Caption"
+                tools:text="Hôm nay 09:30" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
